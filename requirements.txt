@@ -1,0 +1,7 @@
+# The simulator (page_replacement/) needs only Python 3.8+ with Tkinter.
+# The experiments need:
+numpy
+pandas
+scipy
+matplotlib
+libcachesim==0.3.5

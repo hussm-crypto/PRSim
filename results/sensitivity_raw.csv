@@ -1,0 +1,2851 @@
+family,param,value,seed,frames,policy,fault_rate
+Phased,working-set size,3.0,0,5,FIFO,0.119
+Phased,working-set size,3.0,0,5,LRU,0.08
+Phased,working-set size,3.0,0,5,OPT,0.068
+Phased,working-set size,3.0,0,5,LFU,0.395
+Phased,working-set size,3.0,0,5,SC,0.096
+Phased,working-set size,3.0,0,8,FIFO,0.082
+Phased,working-set size,3.0,0,8,LRU,0.065
+Phased,working-set size,3.0,0,8,OPT,0.047
+Phased,working-set size,3.0,0,8,LFU,0.179
+Phased,working-set size,3.0,0,8,SC,0.073
+Phased,working-set size,3.0,1,5,FIFO,0.154
+Phased,working-set size,3.0,1,5,LRU,0.104
+Phased,working-set size,3.0,1,5,OPT,0.081
+Phased,working-set size,3.0,1,5,LFU,0.452
+Phased,working-set size,3.0,1,5,SC,0.127
+Phased,working-set size,3.0,1,8,FIFO,0.098
+Phased,working-set size,3.0,1,8,LRU,0.081
+Phased,working-set size,3.0,1,8,OPT,0.051
+Phased,working-set size,3.0,1,8,LFU,0.238
+Phased,working-set size,3.0,1,8,SC,0.083
+Phased,working-set size,3.0,2,5,FIFO,0.146
+Phased,working-set size,3.0,2,5,LRU,0.096
+Phased,working-set size,3.0,2,5,OPT,0.075
+Phased,working-set size,3.0,2,5,LFU,0.574
+Phased,working-set size,3.0,2,5,SC,0.116
+Phased,working-set size,3.0,2,8,FIFO,0.085
+Phased,working-set size,3.0,2,8,LRU,0.074
+Phased,working-set size,3.0,2,8,OPT,0.048
+Phased,working-set size,3.0,2,8,LFU,0.397
+Phased,working-set size,3.0,2,8,SC,0.077
+Phased,working-set size,3.0,3,5,FIFO,0.164
+Phased,working-set size,3.0,3,5,LRU,0.108
+Phased,working-set size,3.0,3,5,OPT,0.086
+Phased,working-set size,3.0,3,5,LFU,0.464
+Phased,working-set size,3.0,3,5,SC,0.132
+Phased,working-set size,3.0,3,8,FIFO,0.106
+Phased,working-set size,3.0,3,8,LRU,0.083
+Phased,working-set size,3.0,3,8,OPT,0.059
+Phased,working-set size,3.0,3,8,LFU,0.229
+Phased,working-set size,3.0,3,8,SC,0.089
+Phased,working-set size,3.0,4,5,FIFO,0.17
+Phased,working-set size,3.0,4,5,LRU,0.11
+Phased,working-set size,3.0,4,5,OPT,0.089
+Phased,working-set size,3.0,4,5,LFU,0.508
+Phased,working-set size,3.0,4,5,SC,0.143
+Phased,working-set size,3.0,4,8,FIFO,0.105
+Phased,working-set size,3.0,4,8,LRU,0.089
+Phased,working-set size,3.0,4,8,OPT,0.061
+Phased,working-set size,3.0,4,8,LFU,0.352
+Phased,working-set size,3.0,4,8,SC,0.093
+Phased,working-set size,3.0,5,5,FIFO,0.15
+Phased,working-set size,3.0,5,5,LRU,0.103
+Phased,working-set size,3.0,5,5,OPT,0.081
+Phased,working-set size,3.0,5,5,LFU,0.476
+Phased,working-set size,3.0,5,5,SC,0.129
+Phased,working-set size,3.0,5,8,FIFO,0.099
+Phased,working-set size,3.0,5,8,LRU,0.078
+Phased,working-set size,3.0,5,8,OPT,0.053
+Phased,working-set size,3.0,5,8,LFU,0.266
+Phased,working-set size,3.0,5,8,SC,0.082
+Phased,working-set size,3.0,6,5,FIFO,0.148
+Phased,working-set size,3.0,6,5,LRU,0.1
+Phased,working-set size,3.0,6,5,OPT,0.076
+Phased,working-set size,3.0,6,5,LFU,0.552
+Phased,working-set size,3.0,6,5,SC,0.123
+Phased,working-set size,3.0,6,8,FIFO,0.087
+Phased,working-set size,3.0,6,8,LRU,0.066
+Phased,working-set size,3.0,6,8,OPT,0.047
+Phased,working-set size,3.0,6,8,LFU,0.426
+Phased,working-set size,3.0,6,8,SC,0.073
+Phased,working-set size,3.0,7,5,FIFO,0.167
+Phased,working-set size,3.0,7,5,LRU,0.111
+Phased,working-set size,3.0,7,5,OPT,0.09
+Phased,working-set size,3.0,7,5,LFU,0.504
+Phased,working-set size,3.0,7,5,SC,0.14
+Phased,working-set size,3.0,7,8,FIFO,0.113
+Phased,working-set size,3.0,7,8,LRU,0.086
+Phased,working-set size,3.0,7,8,OPT,0.06
+Phased,working-set size,3.0,7,8,LFU,0.382
+Phased,working-set size,3.0,7,8,SC,0.098
+Phased,working-set size,3.0,8,5,FIFO,0.148
+Phased,working-set size,3.0,8,5,LRU,0.107
+Phased,working-set size,3.0,8,5,OPT,0.083
+Phased,working-set size,3.0,8,5,LFU,0.514
+Phased,working-set size,3.0,8,5,SC,0.126
+Phased,working-set size,3.0,8,8,FIFO,0.095
+Phased,working-set size,3.0,8,8,LRU,0.074
+Phased,working-set size,3.0,8,8,OPT,0.055
+Phased,working-set size,3.0,8,8,LFU,0.41
+Phased,working-set size,3.0,8,8,SC,0.079
+Phased,working-set size,3.0,9,5,FIFO,0.162
+Phased,working-set size,3.0,9,5,LRU,0.11
+Phased,working-set size,3.0,9,5,OPT,0.087
+Phased,working-set size,3.0,9,5,LFU,0.48
+Phased,working-set size,3.0,9,5,SC,0.143
+Phased,working-set size,3.0,9,8,FIFO,0.109
+Phased,working-set size,3.0,9,8,LRU,0.088
+Phased,working-set size,3.0,9,8,OPT,0.057
+Phased,working-set size,3.0,9,8,LFU,0.368
+Phased,working-set size,3.0,9,8,SC,0.093
+Phased,working-set size,3.0,10,5,FIFO,0.176
+Phased,working-set size,3.0,10,5,LRU,0.116
+Phased,working-set size,3.0,10,5,OPT,0.09
+Phased,working-set size,3.0,10,5,LFU,0.507
+Phased,working-set size,3.0,10,5,SC,0.14
+Phased,working-set size,3.0,10,8,FIFO,0.113
+Phased,working-set size,3.0,10,8,LRU,0.091
+Phased,working-set size,3.0,10,8,OPT,0.06
+Phased,working-set size,3.0,10,8,LFU,0.345
+Phased,working-set size,3.0,10,8,SC,0.1
+Phased,working-set size,3.0,11,5,FIFO,0.191
+Phased,working-set size,3.0,11,5,LRU,0.125
+Phased,working-set size,3.0,11,5,OPT,0.098
+Phased,working-set size,3.0,11,5,LFU,0.441
+Phased,working-set size,3.0,11,5,SC,0.161
+Phased,working-set size,3.0,11,8,FIFO,0.131
+Phased,working-set size,3.0,11,8,LRU,0.102
+Phased,working-set size,3.0,11,8,OPT,0.065
+Phased,working-set size,3.0,11,8,LFU,0.226
+Phased,working-set size,3.0,11,8,SC,0.107
+Phased,working-set size,3.0,12,5,FIFO,0.172
+Phased,working-set size,3.0,12,5,LRU,0.114
+Phased,working-set size,3.0,12,5,OPT,0.086
+Phased,working-set size,3.0,12,5,LFU,0.447
+Phased,working-set size,3.0,12,5,SC,0.141
+Phased,working-set size,3.0,12,8,FIFO,0.105
+Phased,working-set size,3.0,12,8,LRU,0.085
+Phased,working-set size,3.0,12,8,OPT,0.059
+Phased,working-set size,3.0,12,8,LFU,0.391
+Phased,working-set size,3.0,12,8,SC,0.088
+Phased,working-set size,3.0,13,5,FIFO,0.16
+Phased,working-set size,3.0,13,5,LRU,0.109
+Phased,working-set size,3.0,13,5,OPT,0.085
+Phased,working-set size,3.0,13,5,LFU,0.438
+Phased,working-set size,3.0,13,5,SC,0.141
+Phased,working-set size,3.0,13,8,FIFO,0.095
+Phased,working-set size,3.0,13,8,LRU,0.085
+Phased,working-set size,3.0,13,8,OPT,0.053
+Phased,working-set size,3.0,13,8,LFU,0.3
+Phased,working-set size,3.0,13,8,SC,0.081
+Phased,working-set size,3.0,14,5,FIFO,0.171
+Phased,working-set size,3.0,14,5,LRU,0.11
+Phased,working-set size,3.0,14,5,OPT,0.088
+Phased,working-set size,3.0,14,5,LFU,0.457
+Phased,working-set size,3.0,14,5,SC,0.138
+Phased,working-set size,3.0,14,8,FIFO,0.112
+Phased,working-set size,3.0,14,8,LRU,0.088
+Phased,working-set size,3.0,14,8,OPT,0.057
+Phased,working-set size,3.0,14,8,LFU,0.349
+Phased,working-set size,3.0,14,8,SC,0.094
+Phased,working-set size,3.0,15,5,FIFO,0.161
+Phased,working-set size,3.0,15,5,LRU,0.111
+Phased,working-set size,3.0,15,5,OPT,0.089
+Phased,working-set size,3.0,15,5,LFU,0.457
+Phased,working-set size,3.0,15,5,SC,0.14
+Phased,working-set size,3.0,15,8,FIFO,0.115
+Phased,working-set size,3.0,15,8,LRU,0.094
+Phased,working-set size,3.0,15,8,OPT,0.059
+Phased,working-set size,3.0,15,8,LFU,0.315
+Phased,working-set size,3.0,15,8,SC,0.103
+Phased,working-set size,3.0,16,5,FIFO,0.177
+Phased,working-set size,3.0,16,5,LRU,0.118
+Phased,working-set size,3.0,16,5,OPT,0.096
+Phased,working-set size,3.0,16,5,LFU,0.455
+Phased,working-set size,3.0,16,5,SC,0.154
+Phased,working-set size,3.0,16,8,FIFO,0.12
+Phased,working-set size,3.0,16,8,LRU,0.092
+Phased,working-set size,3.0,16,8,OPT,0.061
+Phased,working-set size,3.0,16,8,LFU,0.294
+Phased,working-set size,3.0,16,8,SC,0.102
+Phased,working-set size,3.0,17,5,FIFO,0.188
+Phased,working-set size,3.0,17,5,LRU,0.138
+Phased,working-set size,3.0,17,5,OPT,0.103
+Phased,working-set size,3.0,17,5,LFU,0.528
+Phased,working-set size,3.0,17,5,SC,0.17
+Phased,working-set size,3.0,17,8,FIFO,0.133
+Phased,working-set size,3.0,17,8,LRU,0.096
+Phased,working-set size,3.0,17,8,OPT,0.065
+Phased,working-set size,3.0,17,8,LFU,0.429
+Phased,working-set size,3.0,17,8,SC,0.1
+Phased,working-set size,3.0,18,5,FIFO,0.159
+Phased,working-set size,3.0,18,5,LRU,0.106
+Phased,working-set size,3.0,18,5,OPT,0.087
+Phased,working-set size,3.0,18,5,LFU,0.43
+Phased,working-set size,3.0,18,5,SC,0.134
+Phased,working-set size,3.0,18,8,FIFO,0.107
+Phased,working-set size,3.0,18,8,LRU,0.083
+Phased,working-set size,3.0,18,8,OPT,0.058
+Phased,working-set size,3.0,18,8,LFU,0.375
+Phased,working-set size,3.0,18,8,SC,0.099
+Phased,working-set size,3.0,19,5,FIFO,0.158
+Phased,working-set size,3.0,19,5,LRU,0.104
+Phased,working-set size,3.0,19,5,OPT,0.085
+Phased,working-set size,3.0,19,5,LFU,0.464
+Phased,working-set size,3.0,19,5,SC,0.13
+Phased,working-set size,3.0,19,8,FIFO,0.105
+Phased,working-set size,3.0,19,8,LRU,0.087
+Phased,working-set size,3.0,19,8,OPT,0.058
+Phased,working-set size,3.0,19,8,LFU,0.318
+Phased,working-set size,3.0,19,8,SC,0.091
+Phased,working-set size,3.0,20,5,FIFO,0.152
+Phased,working-set size,3.0,20,5,LRU,0.102
+Phased,working-set size,3.0,20,5,OPT,0.081
+Phased,working-set size,3.0,20,5,LFU,0.313
+Phased,working-set size,3.0,20,5,SC,0.127
+Phased,working-set size,3.0,20,8,FIFO,0.097
+Phased,working-set size,3.0,20,8,LRU,0.082
+Phased,working-set size,3.0,20,8,OPT,0.055
+Phased,working-set size,3.0,20,8,LFU,0.137
+Phased,working-set size,3.0,20,8,SC,0.089
+Phased,working-set size,3.0,21,5,FIFO,0.155
+Phased,working-set size,3.0,21,5,LRU,0.103
+Phased,working-set size,3.0,21,5,OPT,0.081
+Phased,working-set size,3.0,21,5,LFU,0.423
+Phased,working-set size,3.0,21,5,SC,0.134
+Phased,working-set size,3.0,21,8,FIFO,0.1
+Phased,working-set size,3.0,21,8,LRU,0.078
+Phased,working-set size,3.0,21,8,OPT,0.054
+Phased,working-set size,3.0,21,8,LFU,0.261
+Phased,working-set size,3.0,21,8,SC,0.086
+Phased,working-set size,3.0,22,5,FIFO,0.144
+Phased,working-set size,3.0,22,5,LRU,0.102
+Phased,working-set size,3.0,22,5,OPT,0.079
+Phased,working-set size,3.0,22,5,LFU,0.429
+Phased,working-set size,3.0,22,5,SC,0.12
+Phased,working-set size,3.0,22,8,FIFO,0.099
+Phased,working-set size,3.0,22,8,LRU,0.08
+Phased,working-set size,3.0,22,8,OPT,0.054
+Phased,working-set size,3.0,22,8,LFU,0.331
+Phased,working-set size,3.0,22,8,SC,0.089
+Phased,working-set size,3.0,23,5,FIFO,0.169
+Phased,working-set size,3.0,23,5,LRU,0.113
+Phased,working-set size,3.0,23,5,OPT,0.086
+Phased,working-set size,3.0,23,5,LFU,0.535
+Phased,working-set size,3.0,23,5,SC,0.142
+Phased,working-set size,3.0,23,8,FIFO,0.105
+Phased,working-set size,3.0,23,8,LRU,0.082
+Phased,working-set size,3.0,23,8,OPT,0.059
+Phased,working-set size,3.0,23,8,LFU,0.392
+Phased,working-set size,3.0,23,8,SC,0.089
+Phased,working-set size,3.0,24,5,FIFO,0.142
+Phased,working-set size,3.0,24,5,LRU,0.107
+Phased,working-set size,3.0,24,5,OPT,0.081
+Phased,working-set size,3.0,24,5,LFU,0.508
+Phased,working-set size,3.0,24,5,SC,0.132
+Phased,working-set size,3.0,24,8,FIFO,0.094
+Phased,working-set size,3.0,24,8,LRU,0.079
+Phased,working-set size,3.0,24,8,OPT,0.052
+Phased,working-set size,3.0,24,8,LFU,0.368
+Phased,working-set size,3.0,24,8,SC,0.085
+Phased,working-set size,3.0,25,5,FIFO,0.174
+Phased,working-set size,3.0,25,5,LRU,0.117
+Phased,working-set size,3.0,25,5,OPT,0.087
+Phased,working-set size,3.0,25,5,LFU,0.487
+Phased,working-set size,3.0,25,5,SC,0.147
+Phased,working-set size,3.0,25,8,FIFO,0.111
+Phased,working-set size,3.0,25,8,LRU,0.086
+Phased,working-set size,3.0,25,8,OPT,0.058
+Phased,working-set size,3.0,25,8,LFU,0.327
+Phased,working-set size,3.0,25,8,SC,0.091
+Phased,working-set size,3.0,26,5,FIFO,0.174
+Phased,working-set size,3.0,26,5,LRU,0.116
+Phased,working-set size,3.0,26,5,OPT,0.093
+Phased,working-set size,3.0,26,5,LFU,0.378
+Phased,working-set size,3.0,26,5,SC,0.144
+Phased,working-set size,3.0,26,8,FIFO,0.12
+Phased,working-set size,3.0,26,8,LRU,0.096
+Phased,working-set size,3.0,26,8,OPT,0.06
+Phased,working-set size,3.0,26,8,LFU,0.223
+Phased,working-set size,3.0,26,8,SC,0.1
+Phased,working-set size,3.0,27,5,FIFO,0.162
+Phased,working-set size,3.0,27,5,LRU,0.108
+Phased,working-set size,3.0,27,5,OPT,0.084
+Phased,working-set size,3.0,27,5,LFU,0.465
+Phased,working-set size,3.0,27,5,SC,0.137
+Phased,working-set size,3.0,27,8,FIFO,0.098
+Phased,working-set size,3.0,27,8,LRU,0.076
+Phased,working-set size,3.0,27,8,OPT,0.053
+Phased,working-set size,3.0,27,8,LFU,0.323
+Phased,working-set size,3.0,27,8,SC,0.079
+Phased,working-set size,3.0,28,5,FIFO,0.148
+Phased,working-set size,3.0,28,5,LRU,0.101
+Phased,working-set size,3.0,28,5,OPT,0.079
+Phased,working-set size,3.0,28,5,LFU,0.458
+Phased,working-set size,3.0,28,5,SC,0.129
+Phased,working-set size,3.0,28,8,FIFO,0.102
+Phased,working-set size,3.0,28,8,LRU,0.076
+Phased,working-set size,3.0,28,8,OPT,0.051
+Phased,working-set size,3.0,28,8,LFU,0.359
+Phased,working-set size,3.0,28,8,SC,0.082
+Phased,working-set size,3.0,29,5,FIFO,0.151
+Phased,working-set size,3.0,29,5,LRU,0.102
+Phased,working-set size,3.0,29,5,OPT,0.078
+Phased,working-set size,3.0,29,5,LFU,0.409
+Phased,working-set size,3.0,29,5,SC,0.119
+Phased,working-set size,3.0,29,8,FIFO,0.104
+Phased,working-set size,3.0,29,8,LRU,0.075
+Phased,working-set size,3.0,29,8,OPT,0.052
+Phased,working-set size,3.0,29,8,LFU,0.312
+Phased,working-set size,3.0,29,8,SC,0.081
+Phased,working-set size,5.0,0,5,FIFO,0.25
+Phased,working-set size,5.0,0,5,LRU,0.202
+Phased,working-set size,5.0,0,5,OPT,0.125
+Phased,working-set size,5.0,0,5,LFU,0.537
+Phased,working-set size,5.0,0,5,SC,0.234
+Phased,working-set size,5.0,0,8,FIFO,0.128
+Phased,working-set size,5.0,0,8,LRU,0.081
+Phased,working-set size,5.0,0,8,OPT,0.059
+Phased,working-set size,5.0,0,8,LFU,0.386
+Phased,working-set size,5.0,0,8,SC,0.105
+Phased,working-set size,5.0,1,5,FIFO,0.26
+Phased,working-set size,5.0,1,5,LRU,0.208
+Phased,working-set size,5.0,1,5,OPT,0.126
+Phased,working-set size,5.0,1,5,LFU,0.544
+Phased,working-set size,5.0,1,5,SC,0.231
+Phased,working-set size,5.0,1,8,FIFO,0.127
+Phased,working-set size,5.0,1,8,LRU,0.09
+Phased,working-set size,5.0,1,8,OPT,0.064
+Phased,working-set size,5.0,1,8,LFU,0.333
+Phased,working-set size,5.0,1,8,SC,0.106
+Phased,working-set size,5.0,2,5,FIFO,0.297
+Phased,working-set size,5.0,2,5,LRU,0.247
+Phased,working-set size,5.0,2,5,OPT,0.149
+Phased,working-set size,5.0,2,5,LFU,0.62
+Phased,working-set size,5.0,2,5,SC,0.274
+Phased,working-set size,5.0,2,8,FIFO,0.173
+Phased,working-set size,5.0,2,8,LRU,0.112
+Phased,working-set size,5.0,2,8,OPT,0.078
+Phased,working-set size,5.0,2,8,LFU,0.454
+Phased,working-set size,5.0,2,8,SC,0.126
+Phased,working-set size,5.0,3,5,FIFO,0.266
+Phased,working-set size,5.0,3,5,LRU,0.224
+Phased,working-set size,5.0,3,5,OPT,0.136
+Phased,working-set size,5.0,3,5,LFU,0.579
+Phased,working-set size,5.0,3,5,SC,0.254
+Phased,working-set size,5.0,3,8,FIFO,0.14
+Phased,working-set size,5.0,3,8,LRU,0.094
+Phased,working-set size,5.0,3,8,OPT,0.068
+Phased,working-set size,5.0,3,8,LFU,0.466
+Phased,working-set size,5.0,3,8,SC,0.109
+Phased,working-set size,5.0,4,5,FIFO,0.289
+Phased,working-set size,5.0,4,5,LRU,0.244
+Phased,working-set size,5.0,4,5,OPT,0.145
+Phased,working-set size,5.0,4,5,LFU,0.61
+Phased,working-set size,5.0,4,5,SC,0.271
+Phased,working-set size,5.0,4,8,FIFO,0.149
+Phased,working-set size,5.0,4,8,LRU,0.101
+Phased,working-set size,5.0,4,8,OPT,0.07
+Phased,working-set size,5.0,4,8,LFU,0.414
+Phased,working-set size,5.0,4,8,SC,0.117
+Phased,working-set size,5.0,5,5,FIFO,0.269
+Phased,working-set size,5.0,5,5,LRU,0.238
+Phased,working-set size,5.0,5,5,OPT,0.143
+Phased,working-set size,5.0,5,5,LFU,0.534
+Phased,working-set size,5.0,5,5,SC,0.246
+Phased,working-set size,5.0,5,8,FIFO,0.145
+Phased,working-set size,5.0,5,8,LRU,0.098
+Phased,working-set size,5.0,5,8,OPT,0.069
+Phased,working-set size,5.0,5,8,LFU,0.423
+Phased,working-set size,5.0,5,8,SC,0.114
+Phased,working-set size,5.0,6,5,FIFO,0.243
+Phased,working-set size,5.0,6,5,LRU,0.189
+Phased,working-set size,5.0,6,5,OPT,0.121
+Phased,working-set size,5.0,6,5,LFU,0.607
+Phased,working-set size,5.0,6,5,SC,0.216
+Phased,working-set size,5.0,6,8,FIFO,0.12
+Phased,working-set size,5.0,6,8,LRU,0.088
+Phased,working-set size,5.0,6,8,OPT,0.063
+Phased,working-set size,5.0,6,8,LFU,0.448
+Phased,working-set size,5.0,6,8,SC,0.103
+Phased,working-set size,5.0,7,5,FIFO,0.257
+Phased,working-set size,5.0,7,5,LRU,0.209
+Phased,working-set size,5.0,7,5,OPT,0.133
+Phased,working-set size,5.0,7,5,LFU,0.641
+Phased,working-set size,5.0,7,5,SC,0.249
+Phased,working-set size,5.0,7,8,FIFO,0.126
+Phased,working-set size,5.0,7,8,LRU,0.091
+Phased,working-set size,5.0,7,8,OPT,0.061
+Phased,working-set size,5.0,7,8,LFU,0.504
+Phased,working-set size,5.0,7,8,SC,0.099
+Phased,working-set size,5.0,8,5,FIFO,0.248
+Phased,working-set size,5.0,8,5,LRU,0.204
+Phased,working-set size,5.0,8,5,OPT,0.127
+Phased,working-set size,5.0,8,5,LFU,0.567
+Phased,working-set size,5.0,8,5,SC,0.238
+Phased,working-set size,5.0,8,8,FIFO,0.117
+Phased,working-set size,5.0,8,8,LRU,0.085
+Phased,working-set size,5.0,8,8,OPT,0.066
+Phased,working-set size,5.0,8,8,LFU,0.383
+Phased,working-set size,5.0,8,8,SC,0.099
+Phased,working-set size,5.0,9,5,FIFO,0.276
+Phased,working-set size,5.0,9,5,LRU,0.225
+Phased,working-set size,5.0,9,5,OPT,0.136
+Phased,working-set size,5.0,9,5,LFU,0.523
+Phased,working-set size,5.0,9,5,SC,0.261
+Phased,working-set size,5.0,9,8,FIFO,0.133
+Phased,working-set size,5.0,9,8,LRU,0.094
+Phased,working-set size,5.0,9,8,OPT,0.065
+Phased,working-set size,5.0,9,8,LFU,0.351
+Phased,working-set size,5.0,9,8,SC,0.107
+Phased,working-set size,5.0,10,5,FIFO,0.275
+Phased,working-set size,5.0,10,5,LRU,0.226
+Phased,working-set size,5.0,10,5,OPT,0.135
+Phased,working-set size,5.0,10,5,LFU,0.544
+Phased,working-set size,5.0,10,5,SC,0.253
+Phased,working-set size,5.0,10,8,FIFO,0.14
+Phased,working-set size,5.0,10,8,LRU,0.095
+Phased,working-set size,5.0,10,8,OPT,0.07
+Phased,working-set size,5.0,10,8,LFU,0.439
+Phased,working-set size,5.0,10,8,SC,0.108
+Phased,working-set size,5.0,11,5,FIFO,0.298
+Phased,working-set size,5.0,11,5,LRU,0.231
+Phased,working-set size,5.0,11,5,OPT,0.148
+Phased,working-set size,5.0,11,5,LFU,0.645
+Phased,working-set size,5.0,11,5,SC,0.262
+Phased,working-set size,5.0,11,8,FIFO,0.162
+Phased,working-set size,5.0,11,8,LRU,0.114
+Phased,working-set size,5.0,11,8,OPT,0.076
+Phased,working-set size,5.0,11,8,LFU,0.511
+Phased,working-set size,5.0,11,8,SC,0.134
+Phased,working-set size,5.0,12,5,FIFO,0.238
+Phased,working-set size,5.0,12,5,LRU,0.193
+Phased,working-set size,5.0,12,5,OPT,0.119
+Phased,working-set size,5.0,12,5,LFU,0.546
+Phased,working-set size,5.0,12,5,SC,0.22
+Phased,working-set size,5.0,12,8,FIFO,0.114
+Phased,working-set size,5.0,12,8,LRU,0.083
+Phased,working-set size,5.0,12,8,OPT,0.057
+Phased,working-set size,5.0,12,8,LFU,0.389
+Phased,working-set size,5.0,12,8,SC,0.093
+Phased,working-set size,5.0,13,5,FIFO,0.274
+Phased,working-set size,5.0,13,5,LRU,0.219
+Phased,working-set size,5.0,13,5,OPT,0.131
+Phased,working-set size,5.0,13,5,LFU,0.579
+Phased,working-set size,5.0,13,5,SC,0.246
+Phased,working-set size,5.0,13,8,FIFO,0.135
+Phased,working-set size,5.0,13,8,LRU,0.097
+Phased,working-set size,5.0,13,8,OPT,0.065
+Phased,working-set size,5.0,13,8,LFU,0.464
+Phased,working-set size,5.0,13,8,SC,0.111
+Phased,working-set size,5.0,14,5,FIFO,0.326
+Phased,working-set size,5.0,14,5,LRU,0.283
+Phased,working-set size,5.0,14,5,OPT,0.168
+Phased,working-set size,5.0,14,5,LFU,0.541
+Phased,working-set size,5.0,14,5,SC,0.313
+Phased,working-set size,5.0,14,8,FIFO,0.18
+Phased,working-set size,5.0,14,8,LRU,0.125
+Phased,working-set size,5.0,14,8,OPT,0.085
+Phased,working-set size,5.0,14,8,LFU,0.434
+Phased,working-set size,5.0,14,8,SC,0.15
+Phased,working-set size,5.0,15,5,FIFO,0.256
+Phased,working-set size,5.0,15,5,LRU,0.218
+Phased,working-set size,5.0,15,5,OPT,0.132
+Phased,working-set size,5.0,15,5,LFU,0.584
+Phased,working-set size,5.0,15,5,SC,0.25
+Phased,working-set size,5.0,15,8,FIFO,0.139
+Phased,working-set size,5.0,15,8,LRU,0.1
+Phased,working-set size,5.0,15,8,OPT,0.065
+Phased,working-set size,5.0,15,8,LFU,0.415
+Phased,working-set size,5.0,15,8,SC,0.111
+Phased,working-set size,5.0,16,5,FIFO,0.297
+Phased,working-set size,5.0,16,5,LRU,0.246
+Phased,working-set size,5.0,16,5,OPT,0.147
+Phased,working-set size,5.0,16,5,LFU,0.647
+Phased,working-set size,5.0,16,5,SC,0.275
+Phased,working-set size,5.0,16,8,FIFO,0.16
+Phased,working-set size,5.0,16,8,LRU,0.108
+Phased,working-set size,5.0,16,8,OPT,0.075
+Phased,working-set size,5.0,16,8,LFU,0.466
+Phased,working-set size,5.0,16,8,SC,0.118
+Phased,working-set size,5.0,17,5,FIFO,0.297
+Phased,working-set size,5.0,17,5,LRU,0.245
+Phased,working-set size,5.0,17,5,OPT,0.152
+Phased,working-set size,5.0,17,5,LFU,0.553
+Phased,working-set size,5.0,17,5,SC,0.275
+Phased,working-set size,5.0,17,8,FIFO,0.166
+Phased,working-set size,5.0,17,8,LRU,0.116
+Phased,working-set size,5.0,17,8,OPT,0.078
+Phased,working-set size,5.0,17,8,LFU,0.315
+Phased,working-set size,5.0,17,8,SC,0.142
+Phased,working-set size,5.0,18,5,FIFO,0.267
+Phased,working-set size,5.0,18,5,LRU,0.237
+Phased,working-set size,5.0,18,5,OPT,0.143
+Phased,working-set size,5.0,18,5,LFU,0.586
+Phased,working-set size,5.0,18,5,SC,0.247
+Phased,working-set size,5.0,18,8,FIFO,0.154
+Phased,working-set size,5.0,18,8,LRU,0.103
+Phased,working-set size,5.0,18,8,OPT,0.074
+Phased,working-set size,5.0,18,8,LFU,0.429
+Phased,working-set size,5.0,18,8,SC,0.124
+Phased,working-set size,5.0,19,5,FIFO,0.298
+Phased,working-set size,5.0,19,5,LRU,0.246
+Phased,working-set size,5.0,19,5,OPT,0.15
+Phased,working-set size,5.0,19,5,LFU,0.553
+Phased,working-set size,5.0,19,5,SC,0.269
+Phased,working-set size,5.0,19,8,FIFO,0.159
+Phased,working-set size,5.0,19,8,LRU,0.111
+Phased,working-set size,5.0,19,8,OPT,0.08
+Phased,working-set size,5.0,19,8,LFU,0.393
+Phased,working-set size,5.0,19,8,SC,0.133
+Phased,working-set size,5.0,20,5,FIFO,0.275
+Phased,working-set size,5.0,20,5,LRU,0.235
+Phased,working-set size,5.0,20,5,OPT,0.144
+Phased,working-set size,5.0,20,5,LFU,0.598
+Phased,working-set size,5.0,20,5,SC,0.262
+Phased,working-set size,5.0,20,8,FIFO,0.155
+Phased,working-set size,5.0,20,8,LRU,0.105
+Phased,working-set size,5.0,20,8,OPT,0.072
+Phased,working-set size,5.0,20,8,LFU,0.423
+Phased,working-set size,5.0,20,8,SC,0.126
+Phased,working-set size,5.0,21,5,FIFO,0.262
+Phased,working-set size,5.0,21,5,LRU,0.211
+Phased,working-set size,5.0,21,5,OPT,0.132
+Phased,working-set size,5.0,21,5,LFU,0.6
+Phased,working-set size,5.0,21,5,SC,0.242
+Phased,working-set size,5.0,21,8,FIFO,0.132
+Phased,working-set size,5.0,21,8,LRU,0.093
+Phased,working-set size,5.0,21,8,OPT,0.065
+Phased,working-set size,5.0,21,8,LFU,0.485
+Phased,working-set size,5.0,21,8,SC,0.108
+Phased,working-set size,5.0,22,5,FIFO,0.248
+Phased,working-set size,5.0,22,5,LRU,0.204
+Phased,working-set size,5.0,22,5,OPT,0.131
+Phased,working-set size,5.0,22,5,LFU,0.591
+Phased,working-set size,5.0,22,5,SC,0.233
+Phased,working-set size,5.0,22,8,FIFO,0.134
+Phased,working-set size,5.0,22,8,LRU,0.104
+Phased,working-set size,5.0,22,8,OPT,0.067
+Phased,working-set size,5.0,22,8,LFU,0.447
+Phased,working-set size,5.0,22,8,SC,0.111
+Phased,working-set size,5.0,23,5,FIFO,0.287
+Phased,working-set size,5.0,23,5,LRU,0.234
+Phased,working-set size,5.0,23,5,OPT,0.142
+Phased,working-set size,5.0,23,5,LFU,0.6
+Phased,working-set size,5.0,23,5,SC,0.267
+Phased,working-set size,5.0,23,8,FIFO,0.137
+Phased,working-set size,5.0,23,8,LRU,0.097
+Phased,working-set size,5.0,23,8,OPT,0.07
+Phased,working-set size,5.0,23,8,LFU,0.473
+Phased,working-set size,5.0,23,8,SC,0.116
+Phased,working-set size,5.0,24,5,FIFO,0.254
+Phased,working-set size,5.0,24,5,LRU,0.197
+Phased,working-set size,5.0,24,5,OPT,0.123
+Phased,working-set size,5.0,24,5,LFU,0.641
+Phased,working-set size,5.0,24,5,SC,0.235
+Phased,working-set size,5.0,24,8,FIFO,0.127
+Phased,working-set size,5.0,24,8,LRU,0.083
+Phased,working-set size,5.0,24,8,OPT,0.056
+Phased,working-set size,5.0,24,8,LFU,0.431
+Phased,working-set size,5.0,24,8,SC,0.1
+Phased,working-set size,5.0,25,5,FIFO,0.276
+Phased,working-set size,5.0,25,5,LRU,0.228
+Phased,working-set size,5.0,25,5,OPT,0.13
+Phased,working-set size,5.0,25,5,LFU,0.672
+Phased,working-set size,5.0,25,5,SC,0.245
+Phased,working-set size,5.0,25,8,FIFO,0.141
+Phased,working-set size,5.0,25,8,LRU,0.096
+Phased,working-set size,5.0,25,8,OPT,0.064
+Phased,working-set size,5.0,25,8,LFU,0.458
+Phased,working-set size,5.0,25,8,SC,0.113
+Phased,working-set size,5.0,26,5,FIFO,0.264
+Phased,working-set size,5.0,26,5,LRU,0.206
+Phased,working-set size,5.0,26,5,OPT,0.132
+Phased,working-set size,5.0,26,5,LFU,0.674
+Phased,working-set size,5.0,26,5,SC,0.235
+Phased,working-set size,5.0,26,8,FIFO,0.144
+Phased,working-set size,5.0,26,8,LRU,0.098
+Phased,working-set size,5.0,26,8,OPT,0.066
+Phased,working-set size,5.0,26,8,LFU,0.409
+Phased,working-set size,5.0,26,8,SC,0.116
+Phased,working-set size,5.0,27,5,FIFO,0.242
+Phased,working-set size,5.0,27,5,LRU,0.205
+Phased,working-set size,5.0,27,5,OPT,0.129
+Phased,working-set size,5.0,27,5,LFU,0.53
+Phased,working-set size,5.0,27,5,SC,0.23
+Phased,working-set size,5.0,27,8,FIFO,0.135
+Phased,working-set size,5.0,27,8,LRU,0.089
+Phased,working-set size,5.0,27,8,OPT,0.067
+Phased,working-set size,5.0,27,8,LFU,0.352
+Phased,working-set size,5.0,27,8,SC,0.106
+Phased,working-set size,5.0,28,5,FIFO,0.248
+Phased,working-set size,5.0,28,5,LRU,0.214
+Phased,working-set size,5.0,28,5,OPT,0.129
+Phased,working-set size,5.0,28,5,LFU,0.629
+Phased,working-set size,5.0,28,5,SC,0.236
+Phased,working-set size,5.0,28,8,FIFO,0.144
+Phased,working-set size,5.0,28,8,LRU,0.099
+Phased,working-set size,5.0,28,8,OPT,0.069
+Phased,working-set size,5.0,28,8,LFU,0.44
+Phased,working-set size,5.0,28,8,SC,0.116
+Phased,working-set size,5.0,29,5,FIFO,0.283
+Phased,working-set size,5.0,29,5,LRU,0.238
+Phased,working-set size,5.0,29,5,OPT,0.138
+Phased,working-set size,5.0,29,5,LFU,0.625
+Phased,working-set size,5.0,29,5,SC,0.257
+Phased,working-set size,5.0,29,8,FIFO,0.151
+Phased,working-set size,5.0,29,8,LRU,0.101
+Phased,working-set size,5.0,29,8,OPT,0.072
+Phased,working-set size,5.0,29,8,LFU,0.397
+Phased,working-set size,5.0,29,8,SC,0.119
+Phased,working-set size,8.0,0,5,FIFO,0.499
+Phased,working-set size,8.0,0,5,LRU,0.493
+Phased,working-set size,8.0,0,5,OPT,0.28
+Phased,working-set size,8.0,0,5,LFU,0.73
+Phased,working-set size,8.0,0,5,SC,0.496
+Phased,working-set size,8.0,0,8,FIFO,0.262
+Phased,working-set size,8.0,0,8,LRU,0.205
+Phased,working-set size,8.0,0,8,OPT,0.124
+Phased,working-set size,8.0,0,8,LFU,0.59
+Phased,working-set size,8.0,0,8,SC,0.232
+Phased,working-set size,8.0,1,5,FIFO,0.491
+Phased,working-set size,8.0,1,5,LRU,0.486
+Phased,working-set size,8.0,1,5,OPT,0.274
+Phased,working-set size,8.0,1,5,LFU,0.706
+Phased,working-set size,8.0,1,5,SC,0.471
+Phased,working-set size,8.0,1,8,FIFO,0.252
+Phased,working-set size,8.0,1,8,LRU,0.21
+Phased,working-set size,8.0,1,8,OPT,0.115
+Phased,working-set size,8.0,1,8,LFU,0.557
+Phased,working-set size,8.0,1,8,SC,0.236
+Phased,working-set size,8.0,2,5,FIFO,0.496
+Phased,working-set size,8.0,2,5,LRU,0.478
+Phased,working-set size,8.0,2,5,OPT,0.269
+Phased,working-set size,8.0,2,5,LFU,0.699
+Phased,working-set size,8.0,2,5,SC,0.489
+Phased,working-set size,8.0,2,8,FIFO,0.262
+Phased,working-set size,8.0,2,8,LRU,0.202
+Phased,working-set size,8.0,2,8,OPT,0.116
+Phased,working-set size,8.0,2,8,LFU,0.519
+Phased,working-set size,8.0,2,8,SC,0.217
+Phased,working-set size,8.0,3,5,FIFO,0.509
+Phased,working-set size,8.0,3,5,LRU,0.48
+Phased,working-set size,8.0,3,5,OPT,0.275
+Phased,working-set size,8.0,3,5,LFU,0.697
+Phased,working-set size,8.0,3,5,SC,0.503
+Phased,working-set size,8.0,3,8,FIFO,0.261
+Phased,working-set size,8.0,3,8,LRU,0.223
+Phased,working-set size,8.0,3,8,OPT,0.118
+Phased,working-set size,8.0,3,8,LFU,0.533
+Phased,working-set size,8.0,3,8,SC,0.251
+Phased,working-set size,8.0,4,5,FIFO,0.483
+Phased,working-set size,8.0,4,5,LRU,0.472
+Phased,working-set size,8.0,4,5,OPT,0.273
+Phased,working-set size,8.0,4,5,LFU,0.646
+Phased,working-set size,8.0,4,5,SC,0.483
+Phased,working-set size,8.0,4,8,FIFO,0.249
+Phased,working-set size,8.0,4,8,LRU,0.21
+Phased,working-set size,8.0,4,8,OPT,0.121
+Phased,working-set size,8.0,4,8,LFU,0.535
+Phased,working-set size,8.0,4,8,SC,0.228
+Phased,working-set size,8.0,5,5,FIFO,0.491
+Phased,working-set size,8.0,5,5,LRU,0.491
+Phased,working-set size,8.0,5,5,OPT,0.28
+Phased,working-set size,8.0,5,5,LFU,0.677
+Phased,working-set size,8.0,5,5,SC,0.492
+Phased,working-set size,8.0,5,8,FIFO,0.267
+Phased,working-set size,8.0,5,8,LRU,0.225
+Phased,working-set size,8.0,5,8,OPT,0.122
+Phased,working-set size,8.0,5,8,LFU,0.489
+Phased,working-set size,8.0,5,8,SC,0.25
+Phased,working-set size,8.0,6,5,FIFO,0.474
+Phased,working-set size,8.0,6,5,LRU,0.446
+Phased,working-set size,8.0,6,5,OPT,0.258
+Phased,working-set size,8.0,6,5,LFU,0.624
+Phased,working-set size,8.0,6,5,SC,0.464
+Phased,working-set size,8.0,6,8,FIFO,0.238
+Phased,working-set size,8.0,6,8,LRU,0.187
+Phased,working-set size,8.0,6,8,OPT,0.102
+Phased,working-set size,8.0,6,8,LFU,0.445
+Phased,working-set size,8.0,6,8,SC,0.209
+Phased,working-set size,8.0,7,5,FIFO,0.455
+Phased,working-set size,8.0,7,5,LRU,0.454
+Phased,working-set size,8.0,7,5,OPT,0.257
+Phased,working-set size,8.0,7,5,LFU,0.692
+Phased,working-set size,8.0,7,5,SC,0.454
+Phased,working-set size,8.0,7,8,FIFO,0.213
+Phased,working-set size,8.0,7,8,LRU,0.185
+Phased,working-set size,8.0,7,8,OPT,0.11
+Phased,working-set size,8.0,7,8,LFU,0.497
+Phased,working-set size,8.0,7,8,SC,0.202
+Phased,working-set size,8.0,8,5,FIFO,0.478
+Phased,working-set size,8.0,8,5,LRU,0.458
+Phased,working-set size,8.0,8,5,OPT,0.27
+Phased,working-set size,8.0,8,5,LFU,0.674
+Phased,working-set size,8.0,8,5,SC,0.469
+Phased,working-set size,8.0,8,8,FIFO,0.241
+Phased,working-set size,8.0,8,8,LRU,0.206
+Phased,working-set size,8.0,8,8,OPT,0.115
+Phased,working-set size,8.0,8,8,LFU,0.49
+Phased,working-set size,8.0,8,8,SC,0.229
+Phased,working-set size,8.0,9,5,FIFO,0.518
+Phased,working-set size,8.0,9,5,LRU,0.5
+Phased,working-set size,8.0,9,5,OPT,0.284
+Phased,working-set size,8.0,9,5,LFU,0.637
+Phased,working-set size,8.0,9,5,SC,0.515
+Phased,working-set size,8.0,9,8,FIFO,0.273
+Phased,working-set size,8.0,9,8,LRU,0.216
+Phased,working-set size,8.0,9,8,OPT,0.123
+Phased,working-set size,8.0,9,8,LFU,0.466
+Phased,working-set size,8.0,9,8,SC,0.247
+Phased,working-set size,8.0,10,5,FIFO,0.506
+Phased,working-set size,8.0,10,5,LRU,0.49
+Phased,working-set size,8.0,10,5,OPT,0.282
+Phased,working-set size,8.0,10,5,LFU,0.653
+Phased,working-set size,8.0,10,5,SC,0.495
+Phased,working-set size,8.0,10,8,FIFO,0.283
+Phased,working-set size,8.0,10,8,LRU,0.223
+Phased,working-set size,8.0,10,8,OPT,0.124
+Phased,working-set size,8.0,10,8,LFU,0.506
+Phased,working-set size,8.0,10,8,SC,0.243
+Phased,working-set size,8.0,11,5,FIFO,0.534
+Phased,working-set size,8.0,11,5,LRU,0.496
+Phased,working-set size,8.0,11,5,OPT,0.287
+Phased,working-set size,8.0,11,5,LFU,0.708
+Phased,working-set size,8.0,11,5,SC,0.512
+Phased,working-set size,8.0,11,8,FIFO,0.29
+Phased,working-set size,8.0,11,8,LRU,0.243
+Phased,working-set size,8.0,11,8,OPT,0.124
+Phased,working-set size,8.0,11,8,LFU,0.498
+Phased,working-set size,8.0,11,8,SC,0.258
+Phased,working-set size,8.0,12,5,FIFO,0.517
+Phased,working-set size,8.0,12,5,LRU,0.477
+Phased,working-set size,8.0,12,5,OPT,0.276
+Phased,working-set size,8.0,12,5,LFU,0.701
+Phased,working-set size,8.0,12,5,SC,0.491
+Phased,working-set size,8.0,12,8,FIFO,0.274
+Phased,working-set size,8.0,12,8,LRU,0.211
+Phased,working-set size,8.0,12,8,OPT,0.124
+Phased,working-set size,8.0,12,8,LFU,0.474
+Phased,working-set size,8.0,12,8,SC,0.254
+Phased,working-set size,8.0,13,5,FIFO,0.51
+Phased,working-set size,8.0,13,5,LRU,0.491
+Phased,working-set size,8.0,13,5,OPT,0.278
+Phased,working-set size,8.0,13,5,LFU,0.718
+Phased,working-set size,8.0,13,5,SC,0.499
+Phased,working-set size,8.0,13,8,FIFO,0.257
+Phased,working-set size,8.0,13,8,LRU,0.215
+Phased,working-set size,8.0,13,8,OPT,0.119
+Phased,working-set size,8.0,13,8,LFU,0.554
+Phased,working-set size,8.0,13,8,SC,0.228
+Phased,working-set size,8.0,14,5,FIFO,0.522
+Phased,working-set size,8.0,14,5,LRU,0.497
+Phased,working-set size,8.0,14,5,OPT,0.287
+Phased,working-set size,8.0,14,5,LFU,0.681
+Phased,working-set size,8.0,14,5,SC,0.505
+Phased,working-set size,8.0,14,8,FIFO,0.3
+Phased,working-set size,8.0,14,8,LRU,0.242
+Phased,working-set size,8.0,14,8,OPT,0.129
+Phased,working-set size,8.0,14,8,LFU,0.525
+Phased,working-set size,8.0,14,8,SC,0.272
+Phased,working-set size,8.0,15,5,FIFO,0.526
+Phased,working-set size,8.0,15,5,LRU,0.505
+Phased,working-set size,8.0,15,5,OPT,0.282
+Phased,working-set size,8.0,15,5,LFU,0.667
+Phased,working-set size,8.0,15,5,SC,0.503
+Phased,working-set size,8.0,15,8,FIFO,0.285
+Phased,working-set size,8.0,15,8,LRU,0.23
+Phased,working-set size,8.0,15,8,OPT,0.125
+Phased,working-set size,8.0,15,8,LFU,0.518
+Phased,working-set size,8.0,15,8,SC,0.249
+Phased,working-set size,8.0,16,5,FIFO,0.47
+Phased,working-set size,8.0,16,5,LRU,0.462
+Phased,working-set size,8.0,16,5,OPT,0.273
+Phased,working-set size,8.0,16,5,LFU,0.637
+Phased,working-set size,8.0,16,5,SC,0.479
+Phased,working-set size,8.0,16,8,FIFO,0.266
+Phased,working-set size,8.0,16,8,LRU,0.224
+Phased,working-set size,8.0,16,8,OPT,0.121
+Phased,working-set size,8.0,16,8,LFU,0.486
+Phased,working-set size,8.0,16,8,SC,0.234
+Phased,working-set size,8.0,17,5,FIFO,0.506
+Phased,working-set size,8.0,17,5,LRU,0.487
+Phased,working-set size,8.0,17,5,OPT,0.275
+Phased,working-set size,8.0,17,5,LFU,0.693
+Phased,working-set size,8.0,17,5,SC,0.48
+Phased,working-set size,8.0,17,8,FIFO,0.262
+Phased,working-set size,8.0,17,8,LRU,0.216
+Phased,working-set size,8.0,17,8,OPT,0.12
+Phased,working-set size,8.0,17,8,LFU,0.55
+Phased,working-set size,8.0,17,8,SC,0.248
+Phased,working-set size,8.0,18,5,FIFO,0.483
+Phased,working-set size,8.0,18,5,LRU,0.481
+Phased,working-set size,8.0,18,5,OPT,0.274
+Phased,working-set size,8.0,18,5,LFU,0.625
+Phased,working-set size,8.0,18,5,SC,0.476
+Phased,working-set size,8.0,18,8,FIFO,0.264
+Phased,working-set size,8.0,18,8,LRU,0.211
+Phased,working-set size,8.0,18,8,OPT,0.118
+Phased,working-set size,8.0,18,8,LFU,0.465
+Phased,working-set size,8.0,18,8,SC,0.236
+Phased,working-set size,8.0,19,5,FIFO,0.48
+Phased,working-set size,8.0,19,5,LRU,0.458
+Phased,working-set size,8.0,19,5,OPT,0.259
+Phased,working-set size,8.0,19,5,LFU,0.712
+Phased,working-set size,8.0,19,5,SC,0.462
+Phased,working-set size,8.0,19,8,FIFO,0.253
+Phased,working-set size,8.0,19,8,LRU,0.193
+Phased,working-set size,8.0,19,8,OPT,0.107
+Phased,working-set size,8.0,19,8,LFU,0.559
+Phased,working-set size,8.0,19,8,SC,0.219
+Phased,working-set size,8.0,20,5,FIFO,0.491
+Phased,working-set size,8.0,20,5,LRU,0.464
+Phased,working-set size,8.0,20,5,OPT,0.263
+Phased,working-set size,8.0,20,5,LFU,0.668
+Phased,working-set size,8.0,20,5,SC,0.486
+Phased,working-set size,8.0,20,8,FIFO,0.262
+Phased,working-set size,8.0,20,8,LRU,0.195
+Phased,working-set size,8.0,20,8,OPT,0.115
+Phased,working-set size,8.0,20,8,LFU,0.512
+Phased,working-set size,8.0,20,8,SC,0.219
+Phased,working-set size,8.0,21,5,FIFO,0.453
+Phased,working-set size,8.0,21,5,LRU,0.442
+Phased,working-set size,8.0,21,5,OPT,0.255
+Phased,working-set size,8.0,21,5,LFU,0.625
+Phased,working-set size,8.0,21,5,SC,0.445
+Phased,working-set size,8.0,21,8,FIFO,0.229
+Phased,working-set size,8.0,21,8,LRU,0.19
+Phased,working-set size,8.0,21,8,OPT,0.096
+Phased,working-set size,8.0,21,8,LFU,0.464
+Phased,working-set size,8.0,21,8,SC,0.193
+Phased,working-set size,8.0,22,5,FIFO,0.486
+Phased,working-set size,8.0,22,5,LRU,0.462
+Phased,working-set size,8.0,22,5,OPT,0.272
+Phased,working-set size,8.0,22,5,LFU,0.689
+Phased,working-set size,8.0,22,5,SC,0.478
+Phased,working-set size,8.0,22,8,FIFO,0.258
+Phased,working-set size,8.0,22,8,LRU,0.213
+Phased,working-set size,8.0,22,8,OPT,0.116
+Phased,working-set size,8.0,22,8,LFU,0.508
+Phased,working-set size,8.0,22,8,SC,0.239
+Phased,working-set size,8.0,23,5,FIFO,0.515
+Phased,working-set size,8.0,23,5,LRU,0.492
+Phased,working-set size,8.0,23,5,OPT,0.275
+Phased,working-set size,8.0,23,5,LFU,0.631
+Phased,working-set size,8.0,23,5,SC,0.511
+Phased,working-set size,8.0,23,8,FIFO,0.272
+Phased,working-set size,8.0,23,8,LRU,0.221
+Phased,working-set size,8.0,23,8,OPT,0.124
+Phased,working-set size,8.0,23,8,LFU,0.478
+Phased,working-set size,8.0,23,8,SC,0.251
+Phased,working-set size,8.0,24,5,FIFO,0.464
+Phased,working-set size,8.0,24,5,LRU,0.46
+Phased,working-set size,8.0,24,5,OPT,0.248
+Phased,working-set size,8.0,24,5,LFU,0.667
+Phased,working-set size,8.0,24,5,SC,0.476
+Phased,working-set size,8.0,24,8,FIFO,0.223
+Phased,working-set size,8.0,24,8,LRU,0.171
+Phased,working-set size,8.0,24,8,OPT,0.102
+Phased,working-set size,8.0,24,8,LFU,0.514
+Phased,working-set size,8.0,24,8,SC,0.198
+Phased,working-set size,8.0,25,5,FIFO,0.48
+Phased,working-set size,8.0,25,5,LRU,0.491
+Phased,working-set size,8.0,25,5,OPT,0.272
+Phased,working-set size,8.0,25,5,LFU,0.709
+Phased,working-set size,8.0,25,5,SC,0.478
+Phased,working-set size,8.0,25,8,FIFO,0.275
+Phased,working-set size,8.0,25,8,LRU,0.219
+Phased,working-set size,8.0,25,8,OPT,0.118
+Phased,working-set size,8.0,25,8,LFU,0.546
+Phased,working-set size,8.0,25,8,SC,0.247
+Phased,working-set size,8.0,26,5,FIFO,0.476
+Phased,working-set size,8.0,26,5,LRU,0.468
+Phased,working-set size,8.0,26,5,OPT,0.268
+Phased,working-set size,8.0,26,5,LFU,0.617
+Phased,working-set size,8.0,26,5,SC,0.471
+Phased,working-set size,8.0,26,8,FIFO,0.245
+Phased,working-set size,8.0,26,8,LRU,0.204
+Phased,working-set size,8.0,26,8,OPT,0.114
+Phased,working-set size,8.0,26,8,LFU,0.491
+Phased,working-set size,8.0,26,8,SC,0.225
+Phased,working-set size,8.0,27,5,FIFO,0.453
+Phased,working-set size,8.0,27,5,LRU,0.445
+Phased,working-set size,8.0,27,5,OPT,0.256
+Phased,working-set size,8.0,27,5,LFU,0.66
+Phased,working-set size,8.0,27,5,SC,0.452
+Phased,working-set size,8.0,27,8,FIFO,0.247
+Phased,working-set size,8.0,27,8,LRU,0.186
+Phased,working-set size,8.0,27,8,OPT,0.11
+Phased,working-set size,8.0,27,8,LFU,0.499
+Phased,working-set size,8.0,27,8,SC,0.22
+Phased,working-set size,8.0,28,5,FIFO,0.491
+Phased,working-set size,8.0,28,5,LRU,0.481
+Phased,working-set size,8.0,28,5,OPT,0.262
+Phased,working-set size,8.0,28,5,LFU,0.698
+Phased,working-set size,8.0,28,5,SC,0.489
+Phased,working-set size,8.0,28,8,FIFO,0.215
+Phased,working-set size,8.0,28,8,LRU,0.188
+Phased,working-set size,8.0,28,8,OPT,0.105
+Phased,working-set size,8.0,28,8,LFU,0.544
+Phased,working-set size,8.0,28,8,SC,0.196
+Phased,working-set size,8.0,29,5,FIFO,0.492
+Phased,working-set size,8.0,29,5,LRU,0.485
+Phased,working-set size,8.0,29,5,OPT,0.28
+Phased,working-set size,8.0,29,5,LFU,0.693
+Phased,working-set size,8.0,29,5,SC,0.491
+Phased,working-set size,8.0,29,8,FIFO,0.263
+Phased,working-set size,8.0,29,8,LRU,0.224
+Phased,working-set size,8.0,29,8,OPT,0.126
+Phased,working-set size,8.0,29,8,LFU,0.513
+Phased,working-set size,8.0,29,8,SC,0.24
+Phased,phase length,50.0,0,5,FIFO,0.243
+Phased,phase length,50.0,0,5,LRU,0.21
+Phased,phase length,50.0,0,5,OPT,0.143
+Phased,phase length,50.0,0,5,LFU,0.633
+Phased,phase length,50.0,0,5,SC,0.228
+Phased,phase length,50.0,0,8,FIFO,0.141
+Phased,phase length,50.0,0,8,LRU,0.124
+Phased,phase length,50.0,0,8,OPT,0.079
+Phased,phase length,50.0,0,8,LFU,0.491
+Phased,phase length,50.0,0,8,SC,0.13
+Phased,phase length,50.0,1,5,FIFO,0.259
+Phased,phase length,50.0,1,5,LRU,0.226
+Phased,phase length,50.0,1,5,OPT,0.148
+Phased,phase length,50.0,1,5,LFU,0.607
+Phased,phase length,50.0,1,5,SC,0.253
+Phased,phase length,50.0,1,8,FIFO,0.14
+Phased,phase length,50.0,1,8,LRU,0.116
+Phased,phase length,50.0,1,8,OPT,0.081
+Phased,phase length,50.0,1,8,LFU,0.515
+Phased,phase length,50.0,1,8,SC,0.125
+Phased,phase length,50.0,2,5,FIFO,0.29
+Phased,phase length,50.0,2,5,LRU,0.249
+Phased,phase length,50.0,2,5,OPT,0.165
+Phased,phase length,50.0,2,5,LFU,0.604
+Phased,phase length,50.0,2,5,SC,0.283
+Phased,phase length,50.0,2,8,FIFO,0.169
+Phased,phase length,50.0,2,8,LRU,0.132
+Phased,phase length,50.0,2,8,OPT,0.094
+Phased,phase length,50.0,2,8,LFU,0.457
+Phased,phase length,50.0,2,8,SC,0.146
+Phased,phase length,50.0,3,5,FIFO,0.301
+Phased,phase length,50.0,3,5,LRU,0.271
+Phased,phase length,50.0,3,5,OPT,0.173
+Phased,phase length,50.0,3,5,LFU,0.564
+Phased,phase length,50.0,3,5,SC,0.291
+Phased,phase length,50.0,3,8,FIFO,0.166
+Phased,phase length,50.0,3,8,LRU,0.144
+Phased,phase length,50.0,3,8,OPT,0.097
+Phased,phase length,50.0,3,8,LFU,0.415
+Phased,phase length,50.0,3,8,SC,0.151
+Phased,phase length,50.0,4,5,FIFO,0.304
+Phased,phase length,50.0,4,5,LRU,0.243
+Phased,phase length,50.0,4,5,OPT,0.162
+Phased,phase length,50.0,4,5,LFU,0.661
+Phased,phase length,50.0,4,5,SC,0.275
+Phased,phase length,50.0,4,8,FIFO,0.16
+Phased,phase length,50.0,4,8,LRU,0.129
+Phased,phase length,50.0,4,8,OPT,0.084
+Phased,phase length,50.0,4,8,LFU,0.517
+Phased,phase length,50.0,4,8,SC,0.14
+Phased,phase length,50.0,5,5,FIFO,0.315
+Phased,phase length,50.0,5,5,LRU,0.293
+Phased,phase length,50.0,5,5,OPT,0.184
+Phased,phase length,50.0,5,5,LFU,0.628
+Phased,phase length,50.0,5,5,SC,0.305
+Phased,phase length,50.0,5,8,FIFO,0.196
+Phased,phase length,50.0,5,8,LRU,0.15
+Phased,phase length,50.0,5,8,OPT,0.102
+Phased,phase length,50.0,5,8,LFU,0.487
+Phased,phase length,50.0,5,8,SC,0.17
+Phased,phase length,50.0,6,5,FIFO,0.255
+Phased,phase length,50.0,6,5,LRU,0.204
+Phased,phase length,50.0,6,5,OPT,0.145
+Phased,phase length,50.0,6,5,LFU,0.581
+Phased,phase length,50.0,6,5,SC,0.23
+Phased,phase length,50.0,6,8,FIFO,0.138
+Phased,phase length,50.0,6,8,LRU,0.109
+Phased,phase length,50.0,6,8,OPT,0.077
+Phased,phase length,50.0,6,8,LFU,0.387
+Phased,phase length,50.0,6,8,SC,0.118
+Phased,phase length,50.0,7,5,FIFO,0.303
+Phased,phase length,50.0,7,5,LRU,0.26
+Phased,phase length,50.0,7,5,OPT,0.169
+Phased,phase length,50.0,7,5,LFU,0.657
+Phased,phase length,50.0,7,5,SC,0.282
+Phased,phase length,50.0,7,8,FIFO,0.162
+Phased,phase length,50.0,7,8,LRU,0.144
+Phased,phase length,50.0,7,8,OPT,0.095
+Phased,phase length,50.0,7,8,LFU,0.538
+Phased,phase length,50.0,7,8,SC,0.147
+Phased,phase length,50.0,8,5,FIFO,0.292
+Phased,phase length,50.0,8,5,LRU,0.258
+Phased,phase length,50.0,8,5,OPT,0.171
+Phased,phase length,50.0,8,5,LFU,0.595
+Phased,phase length,50.0,8,5,SC,0.275
+Phased,phase length,50.0,8,8,FIFO,0.169
+Phased,phase length,50.0,8,8,LRU,0.144
+Phased,phase length,50.0,8,8,OPT,0.098
+Phased,phase length,50.0,8,8,LFU,0.421
+Phased,phase length,50.0,8,8,SC,0.154
+Phased,phase length,50.0,9,5,FIFO,0.303
+Phased,phase length,50.0,9,5,LRU,0.265
+Phased,phase length,50.0,9,5,OPT,0.174
+Phased,phase length,50.0,9,5,LFU,0.648
+Phased,phase length,50.0,9,5,SC,0.284
+Phased,phase length,50.0,9,8,FIFO,0.162
+Phased,phase length,50.0,9,8,LRU,0.132
+Phased,phase length,50.0,9,8,OPT,0.094
+Phased,phase length,50.0,9,8,LFU,0.508
+Phased,phase length,50.0,9,8,SC,0.144
+Phased,phase length,50.0,10,5,FIFO,0.316
+Phased,phase length,50.0,10,5,LRU,0.272
+Phased,phase length,50.0,10,5,OPT,0.179
+Phased,phase length,50.0,10,5,LFU,0.603
+Phased,phase length,50.0,10,5,SC,0.296
+Phased,phase length,50.0,10,8,FIFO,0.177
+Phased,phase length,50.0,10,8,LRU,0.151
+Phased,phase length,50.0,10,8,OPT,0.105
+Phased,phase length,50.0,10,8,LFU,0.468
+Phased,phase length,50.0,10,8,SC,0.161
+Phased,phase length,50.0,11,5,FIFO,0.304
+Phased,phase length,50.0,11,5,LRU,0.251
+Phased,phase length,50.0,11,5,OPT,0.174
+Phased,phase length,50.0,11,5,LFU,0.674
+Phased,phase length,50.0,11,5,SC,0.281
+Phased,phase length,50.0,11,8,FIFO,0.157
+Phased,phase length,50.0,11,8,LRU,0.142
+Phased,phase length,50.0,11,8,OPT,0.099
+Phased,phase length,50.0,11,8,LFU,0.552
+Phased,phase length,50.0,11,8,SC,0.147
+Phased,phase length,50.0,12,5,FIFO,0.253
+Phased,phase length,50.0,12,5,LRU,0.207
+Phased,phase length,50.0,12,5,OPT,0.146
+Phased,phase length,50.0,12,5,LFU,0.613
+Phased,phase length,50.0,12,5,SC,0.239
+Phased,phase length,50.0,12,8,FIFO,0.144
+Phased,phase length,50.0,12,8,LRU,0.119
+Phased,phase length,50.0,12,8,OPT,0.077
+Phased,phase length,50.0,12,8,LFU,0.455
+Phased,phase length,50.0,12,8,SC,0.129
+Phased,phase length,50.0,13,5,FIFO,0.323
+Phased,phase length,50.0,13,5,LRU,0.273
+Phased,phase length,50.0,13,5,OPT,0.17
+Phased,phase length,50.0,13,5,LFU,0.596
+Phased,phase length,50.0,13,5,SC,0.3
+Phased,phase length,50.0,13,8,FIFO,0.162
+Phased,phase length,50.0,13,8,LRU,0.138
+Phased,phase length,50.0,13,8,OPT,0.097
+Phased,phase length,50.0,13,8,LFU,0.458
+Phased,phase length,50.0,13,8,SC,0.15
+Phased,phase length,50.0,14,5,FIFO,0.328
+Phased,phase length,50.0,14,5,LRU,0.284
+Phased,phase length,50.0,14,5,OPT,0.181
+Phased,phase length,50.0,14,5,LFU,0.612
+Phased,phase length,50.0,14,5,SC,0.302
+Phased,phase length,50.0,14,8,FIFO,0.191
+Phased,phase length,50.0,14,8,LRU,0.147
+Phased,phase length,50.0,14,8,OPT,0.101
+Phased,phase length,50.0,14,8,LFU,0.462
+Phased,phase length,50.0,14,8,SC,0.164
+Phased,phase length,50.0,15,5,FIFO,0.288
+Phased,phase length,50.0,15,5,LRU,0.251
+Phased,phase length,50.0,15,5,OPT,0.171
+Phased,phase length,50.0,15,5,LFU,0.676
+Phased,phase length,50.0,15,5,SC,0.273
+Phased,phase length,50.0,15,8,FIFO,0.167
+Phased,phase length,50.0,15,8,LRU,0.145
+Phased,phase length,50.0,15,8,OPT,0.099
+Phased,phase length,50.0,15,8,LFU,0.534
+Phased,phase length,50.0,15,8,SC,0.156
+Phased,phase length,50.0,16,5,FIFO,0.31
+Phased,phase length,50.0,16,5,LRU,0.264
+Phased,phase length,50.0,16,5,OPT,0.174
+Phased,phase length,50.0,16,5,LFU,0.591
+Phased,phase length,50.0,16,5,SC,0.299
+Phased,phase length,50.0,16,8,FIFO,0.167
+Phased,phase length,50.0,16,8,LRU,0.146
+Phased,phase length,50.0,16,8,OPT,0.1
+Phased,phase length,50.0,16,8,LFU,0.392
+Phased,phase length,50.0,16,8,SC,0.152
+Phased,phase length,50.0,17,5,FIFO,0.311
+Phased,phase length,50.0,17,5,LRU,0.273
+Phased,phase length,50.0,17,5,OPT,0.172
+Phased,phase length,50.0,17,5,LFU,0.583
+Phased,phase length,50.0,17,5,SC,0.294
+Phased,phase length,50.0,17,8,FIFO,0.171
+Phased,phase length,50.0,17,8,LRU,0.143
+Phased,phase length,50.0,17,8,OPT,0.1
+Phased,phase length,50.0,17,8,LFU,0.445
+Phased,phase length,50.0,17,8,SC,0.152
+Phased,phase length,50.0,18,5,FIFO,0.285
+Phased,phase length,50.0,18,5,LRU,0.252
+Phased,phase length,50.0,18,5,OPT,0.163
+Phased,phase length,50.0,18,5,LFU,0.584
+Phased,phase length,50.0,18,5,SC,0.267
+Phased,phase length,50.0,18,8,FIFO,0.166
+Phased,phase length,50.0,18,8,LRU,0.137
+Phased,phase length,50.0,18,8,OPT,0.096
+Phased,phase length,50.0,18,8,LFU,0.448
+Phased,phase length,50.0,18,8,SC,0.142
+Phased,phase length,50.0,19,5,FIFO,0.288
+Phased,phase length,50.0,19,5,LRU,0.238
+Phased,phase length,50.0,19,5,OPT,0.154
+Phased,phase length,50.0,19,5,LFU,0.605
+Phased,phase length,50.0,19,5,SC,0.267
+Phased,phase length,50.0,19,8,FIFO,0.164
+Phased,phase length,50.0,19,8,LRU,0.129
+Phased,phase length,50.0,19,8,OPT,0.084
+Phased,phase length,50.0,19,8,LFU,0.465
+Phased,phase length,50.0,19,8,SC,0.139
+Phased,phase length,50.0,20,5,FIFO,0.285
+Phased,phase length,50.0,20,5,LRU,0.245
+Phased,phase length,50.0,20,5,OPT,0.162
+Phased,phase length,50.0,20,5,LFU,0.629
+Phased,phase length,50.0,20,5,SC,0.275
+Phased,phase length,50.0,20,8,FIFO,0.162
+Phased,phase length,50.0,20,8,LRU,0.129
+Phased,phase length,50.0,20,8,OPT,0.091
+Phased,phase length,50.0,20,8,LFU,0.494
+Phased,phase length,50.0,20,8,SC,0.141
+Phased,phase length,50.0,21,5,FIFO,0.304
+Phased,phase length,50.0,21,5,LRU,0.255
+Phased,phase length,50.0,21,5,OPT,0.166
+Phased,phase length,50.0,21,5,LFU,0.589
+Phased,phase length,50.0,21,5,SC,0.275
+Phased,phase length,50.0,21,8,FIFO,0.152
+Phased,phase length,50.0,21,8,LRU,0.127
+Phased,phase length,50.0,21,8,OPT,0.091
+Phased,phase length,50.0,21,8,LFU,0.472
+Phased,phase length,50.0,21,8,SC,0.128
+Phased,phase length,50.0,22,5,FIFO,0.289
+Phased,phase length,50.0,22,5,LRU,0.247
+Phased,phase length,50.0,22,5,OPT,0.158
+Phased,phase length,50.0,22,5,LFU,0.607
+Phased,phase length,50.0,22,5,SC,0.257
+Phased,phase length,50.0,22,8,FIFO,0.168
+Phased,phase length,50.0,22,8,LRU,0.13
+Phased,phase length,50.0,22,8,OPT,0.092
+Phased,phase length,50.0,22,8,LFU,0.429
+Phased,phase length,50.0,22,8,SC,0.147
+Phased,phase length,50.0,23,5,FIFO,0.307
+Phased,phase length,50.0,23,5,LRU,0.262
+Phased,phase length,50.0,23,5,OPT,0.166
+Phased,phase length,50.0,23,5,LFU,0.642
+Phased,phase length,50.0,23,5,SC,0.289
+Phased,phase length,50.0,23,8,FIFO,0.167
+Phased,phase length,50.0,23,8,LRU,0.128
+Phased,phase length,50.0,23,8,OPT,0.091
+Phased,phase length,50.0,23,8,LFU,0.469
+Phased,phase length,50.0,23,8,SC,0.146
+Phased,phase length,50.0,24,5,FIFO,0.276
+Phased,phase length,50.0,24,5,LRU,0.222
+Phased,phase length,50.0,24,5,OPT,0.148
+Phased,phase length,50.0,24,5,LFU,0.637
+Phased,phase length,50.0,24,5,SC,0.251
+Phased,phase length,50.0,24,8,FIFO,0.139
+Phased,phase length,50.0,24,8,LRU,0.122
+Phased,phase length,50.0,24,8,OPT,0.076
+Phased,phase length,50.0,24,8,LFU,0.437
+Phased,phase length,50.0,24,8,SC,0.123
+Phased,phase length,50.0,25,5,FIFO,0.303
+Phased,phase length,50.0,25,5,LRU,0.259
+Phased,phase length,50.0,25,5,OPT,0.159
+Phased,phase length,50.0,25,5,LFU,0.624
+Phased,phase length,50.0,25,5,SC,0.277
+Phased,phase length,50.0,25,8,FIFO,0.168
+Phased,phase length,50.0,25,8,LRU,0.136
+Phased,phase length,50.0,25,8,OPT,0.089
+Phased,phase length,50.0,25,8,LFU,0.552
+Phased,phase length,50.0,25,8,SC,0.146
+Phased,phase length,50.0,26,5,FIFO,0.296
+Phased,phase length,50.0,26,5,LRU,0.24
+Phased,phase length,50.0,26,5,OPT,0.162
+Phased,phase length,50.0,26,5,LFU,0.603
+Phased,phase length,50.0,26,5,SC,0.277
+Phased,phase length,50.0,26,8,FIFO,0.164
+Phased,phase length,50.0,26,8,LRU,0.132
+Phased,phase length,50.0,26,8,OPT,0.092
+Phased,phase length,50.0,26,8,LFU,0.408
+Phased,phase length,50.0,26,8,SC,0.145
+Phased,phase length,50.0,27,5,FIFO,0.282
+Phased,phase length,50.0,27,5,LRU,0.23
+Phased,phase length,50.0,27,5,OPT,0.152
+Phased,phase length,50.0,27,5,LFU,0.699
+Phased,phase length,50.0,27,5,SC,0.263
+Phased,phase length,50.0,27,8,FIFO,0.161
+Phased,phase length,50.0,27,8,LRU,0.128
+Phased,phase length,50.0,27,8,OPT,0.083
+Phased,phase length,50.0,27,8,LFU,0.518
+Phased,phase length,50.0,27,8,SC,0.146
+Phased,phase length,50.0,28,5,FIFO,0.262
+Phased,phase length,50.0,28,5,LRU,0.222
+Phased,phase length,50.0,28,5,OPT,0.149
+Phased,phase length,50.0,28,5,LFU,0.615
+Phased,phase length,50.0,28,5,SC,0.241
+Phased,phase length,50.0,28,8,FIFO,0.154
+Phased,phase length,50.0,28,8,LRU,0.126
+Phased,phase length,50.0,28,8,OPT,0.085
+Phased,phase length,50.0,28,8,LFU,0.487
+Phased,phase length,50.0,28,8,SC,0.133
+Phased,phase length,50.0,29,5,FIFO,0.284
+Phased,phase length,50.0,29,5,LRU,0.254
+Phased,phase length,50.0,29,5,OPT,0.165
+Phased,phase length,50.0,29,5,LFU,0.671
+Phased,phase length,50.0,29,5,SC,0.27
+Phased,phase length,50.0,29,8,FIFO,0.155
+Phased,phase length,50.0,29,8,LRU,0.138
+Phased,phase length,50.0,29,8,OPT,0.093
+Phased,phase length,50.0,29,8,LFU,0.542
+Phased,phase length,50.0,29,8,SC,0.136
+Phased,phase length,200.0,0,5,FIFO,0.257
+Phased,phase length,200.0,0,5,LRU,0.202
+Phased,phase length,200.0,0,5,OPT,0.123
+Phased,phase length,200.0,0,5,LFU,0.585
+Phased,phase length,200.0,0,5,SC,0.239
+Phased,phase length,200.0,0,8,FIFO,0.12
+Phased,phase length,200.0,0,8,LRU,0.077
+Phased,phase length,200.0,0,8,OPT,0.056
+Phased,phase length,200.0,0,8,LFU,0.376
+Phased,phase length,200.0,0,8,SC,0.093
+Phased,phase length,200.0,1,5,FIFO,0.247
+Phased,phase length,200.0,1,5,LRU,0.195
+Phased,phase length,200.0,1,5,OPT,0.113
+Phased,phase length,200.0,1,5,LFU,0.531
+Phased,phase length,200.0,1,5,SC,0.227
+Phased,phase length,200.0,1,8,FIFO,0.118
+Phased,phase length,200.0,1,8,LRU,0.071
+Phased,phase length,200.0,1,8,OPT,0.051
+Phased,phase length,200.0,1,8,LFU,0.403
+Phased,phase length,200.0,1,8,SC,0.086
+Phased,phase length,200.0,2,5,FIFO,0.259
+Phased,phase length,200.0,2,5,LRU,0.207
+Phased,phase length,200.0,2,5,OPT,0.125
+Phased,phase length,200.0,2,5,LFU,0.551
+Phased,phase length,200.0,2,5,SC,0.232
+Phased,phase length,200.0,2,8,FIFO,0.127
+Phased,phase length,200.0,2,8,LRU,0.08
+Phased,phase length,200.0,2,8,OPT,0.059
+Phased,phase length,200.0,2,8,LFU,0.387
+Phased,phase length,200.0,2,8,SC,0.099
+Phased,phase length,200.0,3,5,FIFO,0.294
+Phased,phase length,200.0,3,5,LRU,0.239
+Phased,phase length,200.0,3,5,OPT,0.14
+Phased,phase length,200.0,3,5,LFU,0.578
+Phased,phase length,200.0,3,5,SC,0.272
+Phased,phase length,200.0,3,8,FIFO,0.15
+Phased,phase length,200.0,3,8,LRU,0.096
+Phased,phase length,200.0,3,8,OPT,0.068
+Phased,phase length,200.0,3,8,LFU,0.378
+Phased,phase length,200.0,3,8,SC,0.122
+Phased,phase length,200.0,4,5,FIFO,0.296
+Phased,phase length,200.0,4,5,LRU,0.244
+Phased,phase length,200.0,4,5,OPT,0.14
+Phased,phase length,200.0,4,5,LFU,0.474
+Phased,phase length,200.0,4,5,SC,0.267
+Phased,phase length,200.0,4,8,FIFO,0.152
+Phased,phase length,200.0,4,8,LRU,0.09
+Phased,phase length,200.0,4,8,OPT,0.067
+Phased,phase length,200.0,4,8,LFU,0.345
+Phased,phase length,200.0,4,8,SC,0.113
+Phased,phase length,200.0,5,5,FIFO,0.298
+Phased,phase length,200.0,5,5,LRU,0.251
+Phased,phase length,200.0,5,5,OPT,0.148
+Phased,phase length,200.0,5,5,LFU,0.548
+Phased,phase length,200.0,5,5,SC,0.274
+Phased,phase length,200.0,5,8,FIFO,0.157
+Phased,phase length,200.0,5,8,LRU,0.099
+Phased,phase length,200.0,5,8,OPT,0.072
+Phased,phase length,200.0,5,8,LFU,0.382
+Phased,phase length,200.0,5,8,SC,0.12
+Phased,phase length,200.0,6,5,FIFO,0.254
+Phased,phase length,200.0,6,5,LRU,0.189
+Phased,phase length,200.0,6,5,OPT,0.116
+Phased,phase length,200.0,6,5,LFU,0.437
+Phased,phase length,200.0,6,5,SC,0.221
+Phased,phase length,200.0,6,8,FIFO,0.118
+Phased,phase length,200.0,6,8,LRU,0.073
+Phased,phase length,200.0,6,8,OPT,0.049
+Phased,phase length,200.0,6,8,LFU,0.27
+Phased,phase length,200.0,6,8,SC,0.093
+Phased,phase length,200.0,7,5,FIFO,0.302
+Phased,phase length,200.0,7,5,LRU,0.242
+Phased,phase length,200.0,7,5,OPT,0.138
+Phased,phase length,200.0,7,5,LFU,0.442
+Phased,phase length,200.0,7,5,SC,0.27
+Phased,phase length,200.0,7,8,FIFO,0.146
+Phased,phase length,200.0,7,8,LRU,0.085
+Phased,phase length,200.0,7,8,OPT,0.061
+Phased,phase length,200.0,7,8,LFU,0.297
+Phased,phase length,200.0,7,8,SC,0.102
+Phased,phase length,200.0,8,5,FIFO,0.279
+Phased,phase length,200.0,8,5,LRU,0.218
+Phased,phase length,200.0,8,5,OPT,0.134
+Phased,phase length,200.0,8,5,LFU,0.541
+Phased,phase length,200.0,8,5,SC,0.258
+Phased,phase length,200.0,8,8,FIFO,0.133
+Phased,phase length,200.0,8,8,LRU,0.083
+Phased,phase length,200.0,8,8,OPT,0.062
+Phased,phase length,200.0,8,8,LFU,0.309
+Phased,phase length,200.0,8,8,SC,0.099
+Phased,phase length,200.0,9,5,FIFO,0.287
+Phased,phase length,200.0,9,5,LRU,0.226
+Phased,phase length,200.0,9,5,OPT,0.134
+Phased,phase length,200.0,9,5,LFU,0.5
+Phased,phase length,200.0,9,5,SC,0.265
+Phased,phase length,200.0,9,8,FIFO,0.138
+Phased,phase length,200.0,9,8,LRU,0.082
+Phased,phase length,200.0,9,8,OPT,0.057
+Phased,phase length,200.0,9,8,LFU,0.339
+Phased,phase length,200.0,9,8,SC,0.096
+Phased,phase length,200.0,10,5,FIFO,0.269
+Phased,phase length,200.0,10,5,LRU,0.218
+Phased,phase length,200.0,10,5,OPT,0.129
+Phased,phase length,200.0,10,5,LFU,0.568
+Phased,phase length,200.0,10,5,SC,0.245
+Phased,phase length,200.0,10,8,FIFO,0.147
+Phased,phase length,200.0,10,8,LRU,0.086
+Phased,phase length,200.0,10,8,OPT,0.066
+Phased,phase length,200.0,10,8,LFU,0.443
+Phased,phase length,200.0,10,8,SC,0.107
+Phased,phase length,200.0,11,5,FIFO,0.276
+Phased,phase length,200.0,11,5,LRU,0.211
+Phased,phase length,200.0,11,5,OPT,0.129
+Phased,phase length,200.0,11,5,LFU,0.605
+Phased,phase length,200.0,11,5,SC,0.246
+Phased,phase length,200.0,11,8,FIFO,0.15
+Phased,phase length,200.0,11,8,LRU,0.092
+Phased,phase length,200.0,11,8,OPT,0.064
+Phased,phase length,200.0,11,8,LFU,0.5
+Phased,phase length,200.0,11,8,SC,0.112
+Phased,phase length,200.0,12,5,FIFO,0.23
+Phased,phase length,200.0,12,5,LRU,0.168
+Phased,phase length,200.0,12,5,OPT,0.103
+Phased,phase length,200.0,12,5,LFU,0.443
+Phased,phase length,200.0,12,5,SC,0.207
+Phased,phase length,200.0,12,8,FIFO,0.11
+Phased,phase length,200.0,12,8,LRU,0.069
+Phased,phase length,200.0,12,8,OPT,0.048
+Phased,phase length,200.0,12,8,LFU,0.341
+Phased,phase length,200.0,12,8,SC,0.079
+Phased,phase length,200.0,13,5,FIFO,0.304
+Phased,phase length,200.0,13,5,LRU,0.241
+Phased,phase length,200.0,13,5,OPT,0.143
+Phased,phase length,200.0,13,5,LFU,0.438
+Phased,phase length,200.0,13,5,SC,0.27
+Phased,phase length,200.0,13,8,FIFO,0.159
+Phased,phase length,200.0,13,8,LRU,0.099
+Phased,phase length,200.0,13,8,OPT,0.071
+Phased,phase length,200.0,13,8,LFU,0.3
+Phased,phase length,200.0,13,8,SC,0.122
+Phased,phase length,200.0,14,5,FIFO,0.306
+Phased,phase length,200.0,14,5,LRU,0.244
+Phased,phase length,200.0,14,5,OPT,0.147
+Phased,phase length,200.0,14,5,LFU,0.525
+Phased,phase length,200.0,14,5,SC,0.269
+Phased,phase length,200.0,14,8,FIFO,0.158
+Phased,phase length,200.0,14,8,LRU,0.1
+Phased,phase length,200.0,14,8,OPT,0.069
+Phased,phase length,200.0,14,8,LFU,0.361
+Phased,phase length,200.0,14,8,SC,0.13
+Phased,phase length,200.0,15,5,FIFO,0.271
+Phased,phase length,200.0,15,5,LRU,0.215
+Phased,phase length,200.0,15,5,OPT,0.13
+Phased,phase length,200.0,15,5,LFU,0.442
+Phased,phase length,200.0,15,5,SC,0.26
+Phased,phase length,200.0,15,8,FIFO,0.136
+Phased,phase length,200.0,15,8,LRU,0.089
+Phased,phase length,200.0,15,8,OPT,0.061
+Phased,phase length,200.0,15,8,LFU,0.308
+Phased,phase length,200.0,15,8,SC,0.103
+Phased,phase length,200.0,16,5,FIFO,0.283
+Phased,phase length,200.0,16,5,LRU,0.235
+Phased,phase length,200.0,16,5,OPT,0.136
+Phased,phase length,200.0,16,5,LFU,0.497
+Phased,phase length,200.0,16,5,SC,0.266
+Phased,phase length,200.0,16,8,FIFO,0.141
+Phased,phase length,200.0,16,8,LRU,0.097
+Phased,phase length,200.0,16,8,OPT,0.068
+Phased,phase length,200.0,16,8,LFU,0.289
+Phased,phase length,200.0,16,8,SC,0.11
+Phased,phase length,200.0,17,5,FIFO,0.299
+Phased,phase length,200.0,17,5,LRU,0.235
+Phased,phase length,200.0,17,5,OPT,0.14
+Phased,phase length,200.0,17,5,LFU,0.451
+Phased,phase length,200.0,17,5,SC,0.276
+Phased,phase length,200.0,17,8,FIFO,0.143
+Phased,phase length,200.0,17,8,LRU,0.091
+Phased,phase length,200.0,17,8,OPT,0.063
+Phased,phase length,200.0,17,8,LFU,0.33
+Phased,phase length,200.0,17,8,SC,0.11
+Phased,phase length,200.0,18,5,FIFO,0.259
+Phased,phase length,200.0,18,5,LRU,0.218
+Phased,phase length,200.0,18,5,OPT,0.123
+Phased,phase length,200.0,18,5,LFU,0.535
+Phased,phase length,200.0,18,5,SC,0.235
+Phased,phase length,200.0,18,8,FIFO,0.137
+Phased,phase length,200.0,18,8,LRU,0.088
+Phased,phase length,200.0,18,8,OPT,0.061
+Phased,phase length,200.0,18,8,LFU,0.369
+Phased,phase length,200.0,18,8,SC,0.109
+Phased,phase length,200.0,19,5,FIFO,0.308
+Phased,phase length,200.0,19,5,LRU,0.247
+Phased,phase length,200.0,19,5,OPT,0.143
+Phased,phase length,200.0,19,5,LFU,0.423
+Phased,phase length,200.0,19,5,SC,0.287
+Phased,phase length,200.0,19,8,FIFO,0.166
+Phased,phase length,200.0,19,8,LRU,0.094
+Phased,phase length,200.0,19,8,OPT,0.069
+Phased,phase length,200.0,19,8,LFU,0.272
+Phased,phase length,200.0,19,8,SC,0.126
+Phased,phase length,200.0,20,5,FIFO,0.271
+Phased,phase length,200.0,20,5,LRU,0.225
+Phased,phase length,200.0,20,5,OPT,0.126
+Phased,phase length,200.0,20,5,LFU,0.578
+Phased,phase length,200.0,20,5,SC,0.249
+Phased,phase length,200.0,20,8,FIFO,0.149
+Phased,phase length,200.0,20,8,LRU,0.093
+Phased,phase length,200.0,20,8,OPT,0.064
+Phased,phase length,200.0,20,8,LFU,0.32
+Phased,phase length,200.0,20,8,SC,0.112
+Phased,phase length,200.0,21,5,FIFO,0.26
+Phased,phase length,200.0,21,5,LRU,0.198
+Phased,phase length,200.0,21,5,OPT,0.119
+Phased,phase length,200.0,21,5,LFU,0.556
+Phased,phase length,200.0,21,5,SC,0.238
+Phased,phase length,200.0,21,8,FIFO,0.123
+Phased,phase length,200.0,21,8,LRU,0.074
+Phased,phase length,200.0,21,8,OPT,0.056
+Phased,phase length,200.0,21,8,LFU,0.286
+Phased,phase length,200.0,21,8,SC,0.102
+Phased,phase length,200.0,22,5,FIFO,0.237
+Phased,phase length,200.0,22,5,LRU,0.189
+Phased,phase length,200.0,22,5,OPT,0.113
+Phased,phase length,200.0,22,5,LFU,0.647
+Phased,phase length,200.0,22,5,SC,0.212
+Phased,phase length,200.0,22,8,FIFO,0.12
+Phased,phase length,200.0,22,8,LRU,0.082
+Phased,phase length,200.0,22,8,OPT,0.059
+Phased,phase length,200.0,22,8,LFU,0.557
+Phased,phase length,200.0,22,8,SC,0.105
+Phased,phase length,200.0,23,5,FIFO,0.279
+Phased,phase length,200.0,23,5,LRU,0.218
+Phased,phase length,200.0,23,5,OPT,0.134
+Phased,phase length,200.0,23,5,LFU,0.638
+Phased,phase length,200.0,23,5,SC,0.253
+Phased,phase length,200.0,23,8,FIFO,0.145
+Phased,phase length,200.0,23,8,LRU,0.088
+Phased,phase length,200.0,23,8,OPT,0.061
+Phased,phase length,200.0,23,8,LFU,0.423
+Phased,phase length,200.0,23,8,SC,0.113
+Phased,phase length,200.0,24,5,FIFO,0.254
+Phased,phase length,200.0,24,5,LRU,0.187
+Phased,phase length,200.0,24,5,OPT,0.116
+Phased,phase length,200.0,24,5,LFU,0.549
+Phased,phase length,200.0,24,5,SC,0.227
+Phased,phase length,200.0,24,8,FIFO,0.115
+Phased,phase length,200.0,24,8,LRU,0.074
+Phased,phase length,200.0,24,8,OPT,0.053
+Phased,phase length,200.0,24,8,LFU,0.438
+Phased,phase length,200.0,24,8,SC,0.083
+Phased,phase length,200.0,25,5,FIFO,0.264
+Phased,phase length,200.0,25,5,LRU,0.22
+Phased,phase length,200.0,25,5,OPT,0.123
+Phased,phase length,200.0,25,5,LFU,0.57
+Phased,phase length,200.0,25,5,SC,0.242
+Phased,phase length,200.0,25,8,FIFO,0.129
+Phased,phase length,200.0,25,8,LRU,0.086
+Phased,phase length,200.0,25,8,OPT,0.061
+Phased,phase length,200.0,25,8,LFU,0.338
+Phased,phase length,200.0,25,8,SC,0.102
+Phased,phase length,200.0,26,5,FIFO,0.259
+Phased,phase length,200.0,26,5,LRU,0.211
+Phased,phase length,200.0,26,5,OPT,0.129
+Phased,phase length,200.0,26,5,LFU,0.622
+Phased,phase length,200.0,26,5,SC,0.247
+Phased,phase length,200.0,26,8,FIFO,0.148
+Phased,phase length,200.0,26,8,LRU,0.094
+Phased,phase length,200.0,26,8,OPT,0.064
+Phased,phase length,200.0,26,8,LFU,0.496
+Phased,phase length,200.0,26,8,SC,0.113
+Phased,phase length,200.0,27,5,FIFO,0.263
+Phased,phase length,200.0,27,5,LRU,0.208
+Phased,phase length,200.0,27,5,OPT,0.121
+Phased,phase length,200.0,27,5,LFU,0.575
+Phased,phase length,200.0,27,5,SC,0.237
+Phased,phase length,200.0,27,8,FIFO,0.126
+Phased,phase length,200.0,27,8,LRU,0.082
+Phased,phase length,200.0,27,8,OPT,0.055
+Phased,phase length,200.0,27,8,LFU,0.41
+Phased,phase length,200.0,27,8,SC,0.096
+Phased,phase length,200.0,28,5,FIFO,0.25
+Phased,phase length,200.0,28,5,LRU,0.207
+Phased,phase length,200.0,28,5,OPT,0.118
+Phased,phase length,200.0,28,5,LFU,0.48
+Phased,phase length,200.0,28,5,SC,0.233
+Phased,phase length,200.0,28,8,FIFO,0.131
+Phased,phase length,200.0,28,8,LRU,0.081
+Phased,phase length,200.0,28,8,OPT,0.057
+Phased,phase length,200.0,28,8,LFU,0.304
+Phased,phase length,200.0,28,8,SC,0.096
+Phased,phase length,200.0,29,5,FIFO,0.264
+Phased,phase length,200.0,29,5,LRU,0.215
+Phased,phase length,200.0,29,5,OPT,0.122
+Phased,phase length,200.0,29,5,LFU,0.538
+Phased,phase length,200.0,29,5,SC,0.246
+Phased,phase length,200.0,29,8,FIFO,0.128
+Phased,phase length,200.0,29,8,LRU,0.074
+Phased,phase length,200.0,29,8,OPT,0.057
+Phased,phase length,200.0,29,8,LFU,0.375
+Phased,phase length,200.0,29,8,SC,0.101
+Phased,share inside set,0.8,0,5,FIFO,0.406
+Phased,share inside set,0.8,0,5,LRU,0.358
+Phased,share inside set,0.8,0,5,OPT,0.207
+Phased,share inside set,0.8,0,5,LFU,0.598
+Phased,share inside set,0.8,0,5,SC,0.384
+Phased,share inside set,0.8,0,8,FIFO,0.233
+Phased,share inside set,0.8,0,8,LRU,0.168
+Phased,share inside set,0.8,0,8,OPT,0.108
+Phased,share inside set,0.8,0,8,LFU,0.46
+Phased,share inside set,0.8,0,8,SC,0.199
+Phased,share inside set,0.8,1,5,FIFO,0.386
+Phased,share inside set,0.8,1,5,LRU,0.346
+Phased,share inside set,0.8,1,5,OPT,0.208
+Phased,share inside set,0.8,1,5,LFU,0.581
+Phased,share inside set,0.8,1,5,SC,0.379
+Phased,share inside set,0.8,1,8,FIFO,0.223
+Phased,share inside set,0.8,1,8,LRU,0.177
+Phased,share inside set,0.8,1,8,OPT,0.109
+Phased,share inside set,0.8,1,8,LFU,0.384
+Phased,share inside set,0.8,1,8,SC,0.201
+Phased,share inside set,0.8,2,5,FIFO,0.427
+Phased,share inside set,0.8,2,5,LRU,0.39
+Phased,share inside set,0.8,2,5,OPT,0.226
+Phased,share inside set,0.8,2,5,LFU,0.673
+Phased,share inside set,0.8,2,5,SC,0.416
+Phased,share inside set,0.8,2,8,FIFO,0.273
+Phased,share inside set,0.8,2,8,LRU,0.191
+Phased,share inside set,0.8,2,8,OPT,0.121
+Phased,share inside set,0.8,2,8,LFU,0.495
+Phased,share inside set,0.8,2,8,SC,0.232
+Phased,share inside set,0.8,3,5,FIFO,0.406
+Phased,share inside set,0.8,3,5,LRU,0.341
+Phased,share inside set,0.8,3,5,OPT,0.205
+Phased,share inside set,0.8,3,5,LFU,0.616
+Phased,share inside set,0.8,3,5,SC,0.386
+Phased,share inside set,0.8,3,8,FIFO,0.228
+Phased,share inside set,0.8,3,8,LRU,0.155
+Phased,share inside set,0.8,3,8,OPT,0.106
+Phased,share inside set,0.8,3,8,LFU,0.441
+Phased,share inside set,0.8,3,8,SC,0.184
+Phased,share inside set,0.8,4,5,FIFO,0.402
+Phased,share inside set,0.8,4,5,LRU,0.362
+Phased,share inside set,0.8,4,5,OPT,0.212
+Phased,share inside set,0.8,4,5,LFU,0.637
+Phased,share inside set,0.8,4,5,SC,0.38
+Phased,share inside set,0.8,4,8,FIFO,0.248
+Phased,share inside set,0.8,4,8,LRU,0.18
+Phased,share inside set,0.8,4,8,OPT,0.112
+Phased,share inside set,0.8,4,8,LFU,0.473
+Phased,share inside set,0.8,4,8,SC,0.211
+Phased,share inside set,0.8,5,5,FIFO,0.418
+Phased,share inside set,0.8,5,5,LRU,0.369
+Phased,share inside set,0.8,5,5,OPT,0.211
+Phased,share inside set,0.8,5,5,LFU,0.576
+Phased,share inside set,0.8,5,5,SC,0.377
+Phased,share inside set,0.8,5,8,FIFO,0.235
+Phased,share inside set,0.8,5,8,LRU,0.167
+Phased,share inside set,0.8,5,8,OPT,0.11
+Phased,share inside set,0.8,5,8,LFU,0.455
+Phased,share inside set,0.8,5,8,SC,0.19
+Phased,share inside set,0.8,6,5,FIFO,0.388
+Phased,share inside set,0.8,6,5,LRU,0.33
+Phased,share inside set,0.8,6,5,OPT,0.2
+Phased,share inside set,0.8,6,5,LFU,0.646
+Phased,share inside set,0.8,6,5,SC,0.367
+Phased,share inside set,0.8,6,8,FIFO,0.236
+Phased,share inside set,0.8,6,8,LRU,0.167
+Phased,share inside set,0.8,6,8,OPT,0.11
+Phased,share inside set,0.8,6,8,LFU,0.509
+Phased,share inside set,0.8,6,8,SC,0.19
+Phased,share inside set,0.8,7,5,FIFO,0.4
+Phased,share inside set,0.8,7,5,LRU,0.351
+Phased,share inside set,0.8,7,5,OPT,0.21
+Phased,share inside set,0.8,7,5,LFU,0.672
+Phased,share inside set,0.8,7,5,SC,0.385
+Phased,share inside set,0.8,7,8,FIFO,0.243
+Phased,share inside set,0.8,7,8,LRU,0.17
+Phased,share inside set,0.8,7,8,OPT,0.11
+Phased,share inside set,0.8,7,8,LFU,0.495
+Phased,share inside set,0.8,7,8,SC,0.197
+Phased,share inside set,0.8,8,5,FIFO,0.38
+Phased,share inside set,0.8,8,5,LRU,0.346
+Phased,share inside set,0.8,8,5,OPT,0.2
+Phased,share inside set,0.8,8,5,LFU,0.596
+Phased,share inside set,0.8,8,5,SC,0.374
+Phased,share inside set,0.8,8,8,FIFO,0.211
+Phased,share inside set,0.8,8,8,LRU,0.158
+Phased,share inside set,0.8,8,8,OPT,0.103
+Phased,share inside set,0.8,8,8,LFU,0.436
+Phased,share inside set,0.8,8,8,SC,0.18
+Phased,share inside set,0.8,9,5,FIFO,0.389
+Phased,share inside set,0.8,9,5,LRU,0.356
+Phased,share inside set,0.8,9,5,OPT,0.204
+Phased,share inside set,0.8,9,5,LFU,0.56
+Phased,share inside set,0.8,9,5,SC,0.382
+Phased,share inside set,0.8,9,8,FIFO,0.225
+Phased,share inside set,0.8,9,8,LRU,0.158
+Phased,share inside set,0.8,9,8,OPT,0.102
+Phased,share inside set,0.8,9,8,LFU,0.366
+Phased,share inside set,0.8,9,8,SC,0.184
+Phased,share inside set,0.8,10,5,FIFO,0.38
+Phased,share inside set,0.8,10,5,LRU,0.339
+Phased,share inside set,0.8,10,5,OPT,0.207
+Phased,share inside set,0.8,10,5,LFU,0.586
+Phased,share inside set,0.8,10,5,SC,0.371
+Phased,share inside set,0.8,10,8,FIFO,0.25
+Phased,share inside set,0.8,10,8,LRU,0.175
+Phased,share inside set,0.8,10,8,OPT,0.107
+Phased,share inside set,0.8,10,8,LFU,0.469
+Phased,share inside set,0.8,10,8,SC,0.209
+Phased,share inside set,0.8,11,5,FIFO,0.445
+Phased,share inside set,0.8,11,5,LRU,0.376
+Phased,share inside set,0.8,11,5,OPT,0.228
+Phased,share inside set,0.8,11,5,LFU,0.684
+Phased,share inside set,0.8,11,5,SC,0.409
+Phased,share inside set,0.8,11,8,FIFO,0.271
+Phased,share inside set,0.8,11,8,LRU,0.209
+Phased,share inside set,0.8,11,8,OPT,0.125
+Phased,share inside set,0.8,11,8,LFU,0.543
+Phased,share inside set,0.8,11,8,SC,0.235
+Phased,share inside set,0.8,12,5,FIFO,0.396
+Phased,share inside set,0.8,12,5,LRU,0.348
+Phased,share inside set,0.8,12,5,OPT,0.208
+Phased,share inside set,0.8,12,5,LFU,0.596
+Phased,share inside set,0.8,12,5,SC,0.391
+Phased,share inside set,0.8,12,8,FIFO,0.222
+Phased,share inside set,0.8,12,8,LRU,0.16
+Phased,share inside set,0.8,12,8,OPT,0.103
+Phased,share inside set,0.8,12,8,LFU,0.494
+Phased,share inside set,0.8,12,8,SC,0.186
+Phased,share inside set,0.8,13,5,FIFO,0.394
+Phased,share inside set,0.8,13,5,LRU,0.347
+Phased,share inside set,0.8,13,5,OPT,0.202
+Phased,share inside set,0.8,13,5,LFU,0.639
+Phased,share inside set,0.8,13,5,SC,0.379
+Phased,share inside set,0.8,13,8,FIFO,0.249
+Phased,share inside set,0.8,13,8,LRU,0.172
+Phased,share inside set,0.8,13,8,OPT,0.113
+Phased,share inside set,0.8,13,8,LFU,0.492
+Phased,share inside set,0.8,13,8,SC,0.207
+Phased,share inside set,0.8,14,5,FIFO,0.44
+Phased,share inside set,0.8,14,5,LRU,0.399
+Phased,share inside set,0.8,14,5,OPT,0.234
+Phased,share inside set,0.8,14,5,LFU,0.614
+Phased,share inside set,0.8,14,5,SC,0.425
+Phased,share inside set,0.8,14,8,FIFO,0.278
+Phased,share inside set,0.8,14,8,LRU,0.209
+Phased,share inside set,0.8,14,8,OPT,0.13
+Phased,share inside set,0.8,14,8,LFU,0.465
+Phased,share inside set,0.8,14,8,SC,0.247
+Phased,share inside set,0.8,15,5,FIFO,0.378
+Phased,share inside set,0.8,15,5,LRU,0.332
+Phased,share inside set,0.8,15,5,OPT,0.193
+Phased,share inside set,0.8,15,5,LFU,0.608
+Phased,share inside set,0.8,15,5,SC,0.351
+Phased,share inside set,0.8,15,8,FIFO,0.23
+Phased,share inside set,0.8,15,8,LRU,0.157
+Phased,share inside set,0.8,15,8,OPT,0.102
+Phased,share inside set,0.8,15,8,LFU,0.416
+Phased,share inside set,0.8,15,8,SC,0.18
+Phased,share inside set,0.8,16,5,FIFO,0.405
+Phased,share inside set,0.8,16,5,LRU,0.376
+Phased,share inside set,0.8,16,5,OPT,0.21
+Phased,share inside set,0.8,16,5,LFU,0.66
+Phased,share inside set,0.8,16,5,SC,0.395
+Phased,share inside set,0.8,16,8,FIFO,0.242
+Phased,share inside set,0.8,16,8,LRU,0.173
+Phased,share inside set,0.8,16,8,OPT,0.111
+Phased,share inside set,0.8,16,8,LFU,0.486
+Phased,share inside set,0.8,16,8,SC,0.199
+Phased,share inside set,0.8,17,5,FIFO,0.425
+Phased,share inside set,0.8,17,5,LRU,0.376
+Phased,share inside set,0.8,17,5,OPT,0.229
+Phased,share inside set,0.8,17,5,LFU,0.593
+Phased,share inside set,0.8,17,5,SC,0.4
+Phased,share inside set,0.8,17,8,FIFO,0.273
+Phased,share inside set,0.8,17,8,LRU,0.204
+Phased,share inside set,0.8,17,8,OPT,0.125
+Phased,share inside set,0.8,17,8,LFU,0.356
+Phased,share inside set,0.8,17,8,SC,0.237
+Phased,share inside set,0.8,18,5,FIFO,0.424
+Phased,share inside set,0.8,18,5,LRU,0.39
+Phased,share inside set,0.8,18,5,OPT,0.226
+Phased,share inside set,0.8,18,5,LFU,0.633
+Phased,share inside set,0.8,18,5,SC,0.401
+Phased,share inside set,0.8,18,8,FIFO,0.265
+Phased,share inside set,0.8,18,8,LRU,0.201
+Phased,share inside set,0.8,18,8,OPT,0.124
+Phased,share inside set,0.8,18,8,LFU,0.467
+Phased,share inside set,0.8,18,8,SC,0.228
+Phased,share inside set,0.8,19,5,FIFO,0.434
+Phased,share inside set,0.8,19,5,LRU,0.392
+Phased,share inside set,0.8,19,5,OPT,0.24
+Phased,share inside set,0.8,19,5,LFU,0.568
+Phased,share inside set,0.8,19,5,SC,0.418
+Phased,share inside set,0.8,19,8,FIFO,0.283
+Phased,share inside set,0.8,19,8,LRU,0.21
+Phased,share inside set,0.8,19,8,OPT,0.132
+Phased,share inside set,0.8,19,8,LFU,0.437
+Phased,share inside set,0.8,19,8,SC,0.25
+Phased,share inside set,0.8,20,5,FIFO,0.416
+Phased,share inside set,0.8,20,5,LRU,0.35
+Phased,share inside set,0.8,20,5,OPT,0.204
+Phased,share inside set,0.8,20,5,LFU,0.629
+Phased,share inside set,0.8,20,5,SC,0.39
+Phased,share inside set,0.8,20,8,FIFO,0.248
+Phased,share inside set,0.8,20,8,LRU,0.173
+Phased,share inside set,0.8,20,8,OPT,0.11
+Phased,share inside set,0.8,20,8,LFU,0.459
+Phased,share inside set,0.8,20,8,SC,0.211
+Phased,share inside set,0.8,21,5,FIFO,0.39
+Phased,share inside set,0.8,21,5,LRU,0.342
+Phased,share inside set,0.8,21,5,OPT,0.208
+Phased,share inside set,0.8,21,5,LFU,0.631
+Phased,share inside set,0.8,21,5,SC,0.37
+Phased,share inside set,0.8,21,8,FIFO,0.229
+Phased,share inside set,0.8,21,8,LRU,0.163
+Phased,share inside set,0.8,21,8,OPT,0.105
+Phased,share inside set,0.8,21,8,LFU,0.519
+Phased,share inside set,0.8,21,8,SC,0.195
+Phased,share inside set,0.8,22,5,FIFO,0.363
+Phased,share inside set,0.8,22,5,LRU,0.317
+Phased,share inside set,0.8,22,5,OPT,0.199
+Phased,share inside set,0.8,22,5,LFU,0.619
+Phased,share inside set,0.8,22,5,SC,0.351
+Phased,share inside set,0.8,22,8,FIFO,0.221
+Phased,share inside set,0.8,22,8,LRU,0.169
+Phased,share inside set,0.8,22,8,OPT,0.109
+Phased,share inside set,0.8,22,8,LFU,0.494
+Phased,share inside set,0.8,22,8,SC,0.185
+Phased,share inside set,0.8,23,5,FIFO,0.388
+Phased,share inside set,0.8,23,5,LRU,0.351
+Phased,share inside set,0.8,23,5,OPT,0.205
+Phased,share inside set,0.8,23,5,LFU,0.645
+Phased,share inside set,0.8,23,5,SC,0.39
+Phased,share inside set,0.8,23,8,FIFO,0.233
+Phased,share inside set,0.8,23,8,LRU,0.162
+Phased,share inside set,0.8,23,8,OPT,0.107
+Phased,share inside set,0.8,23,8,LFU,0.502
+Phased,share inside set,0.8,23,8,SC,0.205
+Phased,share inside set,0.8,24,5,FIFO,0.378
+Phased,share inside set,0.8,24,5,LRU,0.319
+Phased,share inside set,0.8,24,5,OPT,0.193
+Phased,share inside set,0.8,24,5,LFU,0.665
+Phased,share inside set,0.8,24,5,SC,0.364
+Phased,share inside set,0.8,24,8,FIFO,0.226
+Phased,share inside set,0.8,24,8,LRU,0.16
+Phased,share inside set,0.8,24,8,OPT,0.096
+Phased,share inside set,0.8,24,8,LFU,0.463
+Phased,share inside set,0.8,24,8,SC,0.174
+Phased,share inside set,0.8,25,5,FIFO,0.392
+Phased,share inside set,0.8,25,5,LRU,0.351
+Phased,share inside set,0.8,25,5,OPT,0.205
+Phased,share inside set,0.8,25,5,LFU,0.683
+Phased,share inside set,0.8,25,5,SC,0.366
+Phased,share inside set,0.8,25,8,FIFO,0.244
+Phased,share inside set,0.8,25,8,LRU,0.174
+Phased,share inside set,0.8,25,8,OPT,0.113
+Phased,share inside set,0.8,25,8,LFU,0.447
+Phased,share inside set,0.8,25,8,SC,0.204
+Phased,share inside set,0.8,26,5,FIFO,0.406
+Phased,share inside set,0.8,26,5,LRU,0.351
+Phased,share inside set,0.8,26,5,OPT,0.216
+Phased,share inside set,0.8,26,5,LFU,0.708
+Phased,share inside set,0.8,26,5,SC,0.382
+Phased,share inside set,0.8,26,8,FIFO,0.245
+Phased,share inside set,0.8,26,8,LRU,0.188
+Phased,share inside set,0.8,26,8,OPT,0.112
+Phased,share inside set,0.8,26,8,LFU,0.505
+Phased,share inside set,0.8,26,8,SC,0.207
+Phased,share inside set,0.8,27,5,FIFO,0.365
+Phased,share inside set,0.8,27,5,LRU,0.329
+Phased,share inside set,0.8,27,5,OPT,0.193
+Phased,share inside set,0.8,27,5,LFU,0.565
+Phased,share inside set,0.8,27,5,SC,0.353
+Phased,share inside set,0.8,27,8,FIFO,0.215
+Phased,share inside set,0.8,27,8,LRU,0.164
+Phased,share inside set,0.8,27,8,OPT,0.106
+Phased,share inside set,0.8,27,8,LFU,0.388
+Phased,share inside set,0.8,27,8,SC,0.185
+Phased,share inside set,0.8,28,5,FIFO,0.393
+Phased,share inside set,0.8,28,5,LRU,0.349
+Phased,share inside set,0.8,28,5,OPT,0.212
+Phased,share inside set,0.8,28,5,LFU,0.663
+Phased,share inside set,0.8,28,5,SC,0.37
+Phased,share inside set,0.8,28,8,FIFO,0.235
+Phased,share inside set,0.8,28,8,LRU,0.175
+Phased,share inside set,0.8,28,8,OPT,0.111
+Phased,share inside set,0.8,28,8,LFU,0.481
+Phased,share inside set,0.8,28,8,SC,0.209
+Phased,share inside set,0.8,29,5,FIFO,0.402
+Phased,share inside set,0.8,29,5,LRU,0.351
+Phased,share inside set,0.8,29,5,OPT,0.2
+Phased,share inside set,0.8,29,5,LFU,0.661
+Phased,share inside set,0.8,29,5,SC,0.378
+Phased,share inside set,0.8,29,8,FIFO,0.221
+Phased,share inside set,0.8,29,8,LRU,0.167
+Phased,share inside set,0.8,29,8,OPT,0.101
+Phased,share inside set,0.8,29,8,LFU,0.441
+Phased,share inside set,0.8,29,8,SC,0.194
+Phased,share inside set,0.95,0,5,FIFO,0.181
+Phased,share inside set,0.95,0,5,LRU,0.141
+Phased,share inside set,0.95,0,5,OPT,0.09
+Phased,share inside set,0.95,0,5,LFU,0.51
+Phased,share inside set,0.95,0,5,SC,0.168
+Phased,share inside set,0.95,0,8,FIFO,0.086
+Phased,share inside set,0.95,0,8,LRU,0.06
+Phased,share inside set,0.95,0,8,OPT,0.045
+Phased,share inside set,0.95,0,8,LFU,0.357
+Phased,share inside set,0.95,0,8,SC,0.074
+Phased,share inside set,0.95,1,5,FIFO,0.187
+Phased,share inside set,0.95,1,5,LRU,0.142
+Phased,share inside set,0.95,1,5,OPT,0.093
+Phased,share inside set,0.95,1,5,LFU,0.52
+Phased,share inside set,0.95,1,5,SC,0.162
+Phased,share inside set,0.95,1,8,FIFO,0.081
+Phased,share inside set,0.95,1,8,LRU,0.063
+Phased,share inside set,0.95,1,8,OPT,0.05
+Phased,share inside set,0.95,1,8,LFU,0.318
+Phased,share inside set,0.95,1,8,SC,0.074
+Phased,share inside set,0.95,2,5,FIFO,0.168
+Phased,share inside set,0.95,2,5,LRU,0.132
+Phased,share inside set,0.95,2,5,OPT,0.091
+Phased,share inside set,0.95,2,5,LFU,0.596
+Phased,share inside set,0.95,2,5,SC,0.16
+Phased,share inside set,0.95,2,8,FIFO,0.082
+Phased,share inside set,0.95,2,8,LRU,0.065
+Phased,share inside set,0.95,2,8,OPT,0.046
+Phased,share inside set,0.95,2,8,LFU,0.436
+Phased,share inside set,0.95,2,8,SC,0.069
+Phased,share inside set,0.95,3,5,FIFO,0.168
+Phased,share inside set,0.95,3,5,LRU,0.134
+Phased,share inside set,0.95,3,5,OPT,0.087
+Phased,share inside set,0.95,3,5,LFU,0.562
+Phased,share inside set,0.95,3,5,SC,0.163
+Phased,share inside set,0.95,3,8,FIFO,0.076
+Phased,share inside set,0.95,3,8,LRU,0.058
+Phased,share inside set,0.95,3,8,OPT,0.043
+Phased,share inside set,0.95,3,8,LFU,0.447
+Phased,share inside set,0.95,3,8,SC,0.062
+Phased,share inside set,0.95,4,5,FIFO,0.19
+Phased,share inside set,0.95,4,5,LRU,0.148
+Phased,share inside set,0.95,4,5,OPT,0.098
+Phased,share inside set,0.95,4,5,LFU,0.584
+Phased,share inside set,0.95,4,5,SC,0.179
+Phased,share inside set,0.95,4,8,FIFO,0.086
+Phased,share inside set,0.95,4,8,LRU,0.064
+Phased,share inside set,0.95,4,8,OPT,0.048
+Phased,share inside set,0.95,4,8,LFU,0.403
+Phased,share inside set,0.95,4,8,SC,0.071
+Phased,share inside set,0.95,5,5,FIFO,0.179
+Phased,share inside set,0.95,5,5,LRU,0.15
+Phased,share inside set,0.95,5,5,OPT,0.095
+Phased,share inside set,0.95,5,5,LFU,0.512
+Phased,share inside set,0.95,5,5,SC,0.161
+Phased,share inside set,0.95,5,8,FIFO,0.093
+Phased,share inside set,0.95,5,8,LRU,0.064
+Phased,share inside set,0.95,5,8,OPT,0.048
+Phased,share inside set,0.95,5,8,LFU,0.405
+Phased,share inside set,0.95,5,8,SC,0.079
+Phased,share inside set,0.95,6,5,FIFO,0.167
+Phased,share inside set,0.95,6,5,LRU,0.119
+Phased,share inside set,0.95,6,5,OPT,0.087
+Phased,share inside set,0.95,6,5,LFU,0.59
+Phased,share inside set,0.95,6,5,SC,0.15
+Phased,share inside set,0.95,6,8,FIFO,0.081
+Phased,share inside set,0.95,6,8,LRU,0.064
+Phased,share inside set,0.95,6,8,OPT,0.048
+Phased,share inside set,0.95,6,8,LFU,0.433
+Phased,share inside set,0.95,6,8,SC,0.068
+Phased,share inside set,0.95,7,5,FIFO,0.202
+Phased,share inside set,0.95,7,5,LRU,0.147
+Phased,share inside set,0.95,7,5,OPT,0.099
+Phased,share inside set,0.95,7,5,LFU,0.622
+Phased,share inside set,0.95,7,5,SC,0.181
+Phased,share inside set,0.95,7,8,FIFO,0.089
+Phased,share inside set,0.95,7,8,LRU,0.069
+Phased,share inside set,0.95,7,8,OPT,0.049
+Phased,share inside set,0.95,7,8,LFU,0.491
+Phased,share inside set,0.95,7,8,SC,0.076
+Phased,share inside set,0.95,8,5,FIFO,0.123
+Phased,share inside set,0.95,8,5,LRU,0.109
+Phased,share inside set,0.95,8,5,OPT,0.074
+Phased,share inside set,0.95,8,5,LFU,0.511
+Phased,share inside set,0.95,8,5,SC,0.118
+Phased,share inside set,0.95,8,8,FIFO,0.065
+Phased,share inside set,0.95,8,8,LRU,0.058
+Phased,share inside set,0.95,8,8,OPT,0.042
+Phased,share inside set,0.95,8,8,LFU,0.379
+Phased,share inside set,0.95,8,8,SC,0.061
+Phased,share inside set,0.95,9,5,FIFO,0.192
+Phased,share inside set,0.95,9,5,LRU,0.146
+Phased,share inside set,0.95,9,5,OPT,0.095
+Phased,share inside set,0.95,9,5,LFU,0.5
+Phased,share inside set,0.95,9,5,SC,0.172
+Phased,share inside set,0.95,9,8,FIFO,0.081
+Phased,share inside set,0.95,9,8,LRU,0.064
+Phased,share inside set,0.95,9,8,OPT,0.048
+Phased,share inside set,0.95,9,8,LFU,0.329
+Phased,share inside set,0.95,9,8,SC,0.066
+Phased,share inside set,0.95,10,5,FIFO,0.199
+Phased,share inside set,0.95,10,5,LRU,0.159
+Phased,share inside set,0.95,10,5,OPT,0.104
+Phased,share inside set,0.95,10,5,LFU,0.548
+Phased,share inside set,0.95,10,5,SC,0.18
+Phased,share inside set,0.95,10,8,FIFO,0.099
+Phased,share inside set,0.95,10,8,LRU,0.071
+Phased,share inside set,0.95,10,8,OPT,0.053
+Phased,share inside set,0.95,10,8,LFU,0.391
+Phased,share inside set,0.95,10,8,SC,0.08
+Phased,share inside set,0.95,11,5,FIFO,0.199
+Phased,share inside set,0.95,11,5,LRU,0.153
+Phased,share inside set,0.95,11,5,OPT,0.102
+Phased,share inside set,0.95,11,5,LFU,0.612
+Phased,share inside set,0.95,11,5,SC,0.184
+Phased,share inside set,0.95,11,8,FIFO,0.087
+Phased,share inside set,0.95,11,8,LRU,0.074
+Phased,share inside set,0.95,11,8,OPT,0.053
+Phased,share inside set,0.95,11,8,LFU,0.5
+Phased,share inside set,0.95,11,8,SC,0.087
+Phased,share inside set,0.95,12,5,FIFO,0.162
+Phased,share inside set,0.95,12,5,LRU,0.13
+Phased,share inside set,0.95,12,5,OPT,0.082
+Phased,share inside set,0.95,12,5,LFU,0.532
+Phased,share inside set,0.95,12,5,SC,0.147
+Phased,share inside set,0.95,12,8,FIFO,0.067
+Phased,share inside set,0.95,12,8,LRU,0.056
+Phased,share inside set,0.95,12,8,OPT,0.04
+Phased,share inside set,0.95,12,8,LFU,0.372
+Phased,share inside set,0.95,12,8,SC,0.06
+Phased,share inside set,0.95,13,5,FIFO,0.19
+Phased,share inside set,0.95,13,5,LRU,0.153
+Phased,share inside set,0.95,13,5,OPT,0.093
+Phased,share inside set,0.95,13,5,LFU,0.56
+Phased,share inside set,0.95,13,5,SC,0.172
+Phased,share inside set,0.95,13,8,FIFO,0.096
+Phased,share inside set,0.95,13,8,LRU,0.07
+Phased,share inside set,0.95,13,8,OPT,0.051
+Phased,share inside set,0.95,13,8,LFU,0.452
+Phased,share inside set,0.95,13,8,SC,0.077
+Phased,share inside set,0.95,14,5,FIFO,0.207
+Phased,share inside set,0.95,14,5,LRU,0.15
+Phased,share inside set,0.95,14,5,OPT,0.099
+Phased,share inside set,0.95,14,5,LFU,0.56
+Phased,share inside set,0.95,14,5,SC,0.185
+Phased,share inside set,0.95,14,8,FIFO,0.091
+Phased,share inside set,0.95,14,8,LRU,0.068
+Phased,share inside set,0.95,14,8,OPT,0.049
+Phased,share inside set,0.95,14,8,LFU,0.407
+Phased,share inside set,0.95,14,8,SC,0.078
+Phased,share inside set,0.95,15,5,FIFO,0.198
+Phased,share inside set,0.95,15,5,LRU,0.143
+Phased,share inside set,0.95,15,5,OPT,0.096
+Phased,share inside set,0.95,15,5,LFU,0.6
+Phased,share inside set,0.95,15,5,SC,0.18
+Phased,share inside set,0.95,15,8,FIFO,0.078
+Phased,share inside set,0.95,15,8,LRU,0.067
+Phased,share inside set,0.95,15,8,OPT,0.05
+Phased,share inside set,0.95,15,8,LFU,0.374
+Phased,share inside set,0.95,15,8,SC,0.071
+Phased,share inside set,0.95,16,5,FIFO,0.217
+Phased,share inside set,0.95,16,5,LRU,0.168
+Phased,share inside set,0.95,16,5,OPT,0.11
+Phased,share inside set,0.95,16,5,LFU,0.621
+Phased,share inside set,0.95,16,5,SC,0.197
+Phased,share inside set,0.95,16,8,FIFO,0.105
+Phased,share inside set,0.95,16,8,LRU,0.072
+Phased,share inside set,0.95,16,8,OPT,0.058
+Phased,share inside set,0.95,16,8,LFU,0.441
+Phased,share inside set,0.95,16,8,SC,0.088
+Phased,share inside set,0.95,17,5,FIFO,0.212
+Phased,share inside set,0.95,17,5,LRU,0.173
+Phased,share inside set,0.95,17,5,OPT,0.105
+Phased,share inside set,0.95,17,5,LFU,0.534
+Phased,share inside set,0.95,17,5,SC,0.198
+Phased,share inside set,0.95,17,8,FIFO,0.11
+Phased,share inside set,0.95,17,8,LRU,0.081
+Phased,share inside set,0.95,17,8,OPT,0.056
+Phased,share inside set,0.95,17,8,LFU,0.294
+Phased,share inside set,0.95,17,8,SC,0.084
+Phased,share inside set,0.95,18,5,FIFO,0.182
+Phased,share inside set,0.95,18,5,LRU,0.15
+Phased,share inside set,0.95,18,5,OPT,0.1
+Phased,share inside set,0.95,18,5,LFU,0.549
+Phased,share inside set,0.95,18,5,SC,0.171
+Phased,share inside set,0.95,18,8,FIFO,0.09
+Phased,share inside set,0.95,18,8,LRU,0.074
+Phased,share inside set,0.95,18,8,OPT,0.054
+Phased,share inside set,0.95,18,8,LFU,0.393
+Phased,share inside set,0.95,18,8,SC,0.079
+Phased,share inside set,0.95,19,5,FIFO,0.198
+Phased,share inside set,0.95,19,5,LRU,0.152
+Phased,share inside set,0.95,19,5,OPT,0.103
+Phased,share inside set,0.95,19,5,LFU,0.497
+Phased,share inside set,0.95,19,5,SC,0.178
+Phased,share inside set,0.95,19,8,FIFO,0.103
+Phased,share inside set,0.95,19,8,LRU,0.077
+Phased,share inside set,0.95,19,8,OPT,0.055
+Phased,share inside set,0.95,19,8,LFU,0.363
+Phased,share inside set,0.95,19,8,SC,0.089
+Phased,share inside set,0.95,20,5,FIFO,0.214
+Phased,share inside set,0.95,20,5,LRU,0.169
+Phased,share inside set,0.95,20,5,OPT,0.108
+Phased,share inside set,0.95,20,5,LFU,0.589
+Phased,share inside set,0.95,20,5,SC,0.197
+Phased,share inside set,0.95,20,8,FIFO,0.103
+Phased,share inside set,0.95,20,8,LRU,0.075
+Phased,share inside set,0.95,20,8,OPT,0.056
+Phased,share inside set,0.95,20,8,LFU,0.415
+Phased,share inside set,0.95,20,8,SC,0.088
+Phased,share inside set,0.95,21,5,FIFO,0.183
+Phased,share inside set,0.95,21,5,LRU,0.136
+Phased,share inside set,0.95,21,5,OPT,0.091
+Phased,share inside set,0.95,21,5,LFU,0.582
+Phased,share inside set,0.95,21,5,SC,0.163
+Phased,share inside set,0.95,21,8,FIFO,0.081
+Phased,share inside set,0.95,21,8,LRU,0.063
+Phased,share inside set,0.95,21,8,OPT,0.047
+Phased,share inside set,0.95,21,8,LFU,0.473
+Phased,share inside set,0.95,21,8,SC,0.072
+Phased,share inside set,0.95,22,5,FIFO,0.147
+Phased,share inside set,0.95,22,5,LRU,0.111
+Phased,share inside set,0.95,22,5,OPT,0.081
+Phased,share inside set,0.95,22,5,LFU,0.558
+Phased,share inside set,0.95,22,5,SC,0.133
+Phased,share inside set,0.95,22,8,FIFO,0.069
+Phased,share inside set,0.95,22,8,LRU,0.064
+Phased,share inside set,0.95,22,8,OPT,0.044
+Phased,share inside set,0.95,22,8,LFU,0.422
+Phased,share inside set,0.95,22,8,SC,0.061
+Phased,share inside set,0.95,23,5,FIFO,0.195
+Phased,share inside set,0.95,23,5,LRU,0.15
+Phased,share inside set,0.95,23,5,OPT,0.095
+Phased,share inside set,0.95,23,5,LFU,0.59
+Phased,share inside set,0.95,23,5,SC,0.172
+Phased,share inside set,0.95,23,8,FIFO,0.091
+Phased,share inside set,0.95,23,8,LRU,0.069
+Phased,share inside set,0.95,23,8,OPT,0.051
+Phased,share inside set,0.95,23,8,LFU,0.468
+Phased,share inside set,0.95,23,8,SC,0.084
+Phased,share inside set,0.95,24,5,FIFO,0.156
+Phased,share inside set,0.95,24,5,LRU,0.122
+Phased,share inside set,0.95,24,5,OPT,0.08
+Phased,share inside set,0.95,24,5,LFU,0.636
+Phased,share inside set,0.95,24,5,SC,0.141
+Phased,share inside set,0.95,24,8,FIFO,0.072
+Phased,share inside set,0.95,24,8,LRU,0.059
+Phased,share inside set,0.95,24,8,OPT,0.041
+Phased,share inside set,0.95,24,8,LFU,0.418
+Phased,share inside set,0.95,24,8,SC,0.069
+Phased,share inside set,0.95,25,5,FIFO,0.18
+Phased,share inside set,0.95,25,5,LRU,0.143
+Phased,share inside set,0.95,25,5,OPT,0.087
+Phased,share inside set,0.95,25,5,LFU,0.67
+Phased,share inside set,0.95,25,5,SC,0.161
+Phased,share inside set,0.95,25,8,FIFO,0.084
+Phased,share inside set,0.95,25,8,LRU,0.063
+Phased,share inside set,0.95,25,8,OPT,0.045
+Phased,share inside set,0.95,25,8,LFU,0.356
+Phased,share inside set,0.95,25,8,SC,0.077
+Phased,share inside set,0.95,26,5,FIFO,0.177
+Phased,share inside set,0.95,26,5,LRU,0.129
+Phased,share inside set,0.95,26,5,OPT,0.094
+Phased,share inside set,0.95,26,5,LFU,0.663
+Phased,share inside set,0.95,26,5,SC,0.165
+Phased,share inside set,0.95,26,8,FIFO,0.086
+Phased,share inside set,0.95,26,8,LRU,0.06
+Phased,share inside set,0.95,26,8,OPT,0.046
+Phased,share inside set,0.95,26,8,LFU,0.436
+Phased,share inside set,0.95,26,8,SC,0.071
+Phased,share inside set,0.95,27,5,FIFO,0.188
+Phased,share inside set,0.95,27,5,LRU,0.146
+Phased,share inside set,0.95,27,5,OPT,0.103
+Phased,share inside set,0.95,27,5,LFU,0.51
+Phased,share inside set,0.95,27,5,SC,0.177
+Phased,share inside set,0.95,27,8,FIFO,0.086
+Phased,share inside set,0.95,27,8,LRU,0.069
+Phased,share inside set,0.95,27,8,OPT,0.053
+Phased,share inside set,0.95,27,8,LFU,0.333
+Phased,share inside set,0.95,27,8,SC,0.074
+Phased,share inside set,0.95,28,5,FIFO,0.172
+Phased,share inside set,0.95,28,5,LRU,0.143
+Phased,share inside set,0.95,28,5,OPT,0.089
+Phased,share inside set,0.95,28,5,LFU,0.618
+Phased,share inside set,0.95,28,5,SC,0.164
+Phased,share inside set,0.95,28,8,FIFO,0.081
+Phased,share inside set,0.95,28,8,LRU,0.061
+Phased,share inside set,0.95,28,8,OPT,0.044
+Phased,share inside set,0.95,28,8,LFU,0.435
+Phased,share inside set,0.95,28,8,SC,0.072
+Phased,share inside set,0.95,29,5,FIFO,0.2
+Phased,share inside set,0.95,29,5,LRU,0.157
+Phased,share inside set,0.95,29,5,OPT,0.093
+Phased,share inside set,0.95,29,5,LFU,0.614
+Phased,share inside set,0.95,29,5,SC,0.178
+Phased,share inside set,0.95,29,8,FIFO,0.091
+Phased,share inside set,0.95,29,8,LRU,0.065
+Phased,share inside set,0.95,29,8,OPT,0.045
+Phased,share inside set,0.95,29,8,LFU,0.384
+Phased,share inside set,0.95,29,8,SC,0.075
+Loop,loop length,6.0,0,5,FIFO,0.915
+Loop,loop length,6.0,0,5,LRU,0.943
+Loop,loop length,6.0,0,5,OPT,0.238
+Loop,loop length,6.0,0,5,LFU,0.473
+Loop,loop length,6.0,0,5,SC,0.855
+Loop,loop length,6.0,1,5,FIFO,0.929
+Loop,loop length,6.0,1,5,LRU,0.929
+Loop,loop length,6.0,1,5,OPT,0.229
+Loop,loop length,6.0,1,5,LFU,0.374
+Loop,loop length,6.0,1,5,SC,0.929
+Loop,loop length,6.0,2,5,FIFO,0.968
+Loop,loop length,6.0,2,5,LRU,0.975
+Loop,loop length,6.0,2,5,OPT,0.245
+Loop,loop length,6.0,2,5,LFU,0.474
+Loop,loop length,6.0,2,5,SC,0.97
+Loop,loop length,6.0,3,5,FIFO,0.938
+Loop,loop length,6.0,3,5,LRU,0.942
+Loop,loop length,6.0,3,5,OPT,0.233
+Loop,loop length,6.0,3,5,LFU,0.425
+Loop,loop length,6.0,3,5,SC,0.774
+Loop,loop length,6.0,4,5,FIFO,0.843
+Loop,loop length,6.0,4,5,LRU,0.927
+Loop,loop length,6.0,4,5,OPT,0.237
+Loop,loop length,6.0,4,5,LFU,0.411
+Loop,loop length,6.0,4,5,SC,0.824
+Loop,loop length,6.0,5,5,FIFO,0.839
+Loop,loop length,6.0,5,5,LRU,0.913
+Loop,loop length,6.0,5,5,OPT,0.224
+Loop,loop length,6.0,5,5,LFU,0.405
+Loop,loop length,6.0,5,5,SC,0.784
+Loop,loop length,6.0,6,5,FIFO,0.829
+Loop,loop length,6.0,6,5,LRU,0.947
+Loop,loop length,6.0,6,5,OPT,0.232
+Loop,loop length,6.0,6,5,LFU,0.515
+Loop,loop length,6.0,6,5,SC,0.885
+Loop,loop length,6.0,7,5,FIFO,0.943
+Loop,loop length,6.0,7,5,LRU,0.946
+Loop,loop length,6.0,7,5,OPT,0.237
+Loop,loop length,6.0,7,5,LFU,0.377
+Loop,loop length,6.0,7,5,SC,0.924
+Loop,loop length,6.0,8,5,FIFO,0.957
+Loop,loop length,6.0,8,5,LRU,0.968
+Loop,loop length,6.0,8,5,OPT,0.238
+Loop,loop length,6.0,8,5,LFU,0.408
+Loop,loop length,6.0,8,5,SC,0.945
+Loop,loop length,6.0,9,5,FIFO,0.703
+Loop,loop length,6.0,9,5,LRU,0.893
+Loop,loop length,6.0,9,5,OPT,0.223
+Loop,loop length,6.0,9,5,LFU,0.394
+Loop,loop length,6.0,9,5,SC,0.794
+Loop,loop length,6.0,10,5,FIFO,0.774
+Loop,loop length,6.0,10,5,LRU,0.893
+Loop,loop length,6.0,10,5,OPT,0.228
+Loop,loop length,6.0,10,5,LFU,0.399
+Loop,loop length,6.0,10,5,SC,0.832
+Loop,loop length,6.0,11,5,FIFO,0.695
+Loop,loop length,6.0,11,5,LRU,0.945
+Loop,loop length,6.0,11,5,OPT,0.223
+Loop,loop length,6.0,11,5,LFU,0.419
+Loop,loop length,6.0,11,5,SC,0.732
+Loop,loop length,6.0,12,5,FIFO,0.881
+Loop,loop length,6.0,12,5,LRU,0.918
+Loop,loop length,6.0,12,5,OPT,0.232
+Loop,loop length,6.0,12,5,LFU,0.485
+Loop,loop length,6.0,12,5,SC,0.89
+Loop,loop length,6.0,13,5,FIFO,0.942
+Loop,loop length,6.0,13,5,LRU,0.954
+Loop,loop length,6.0,13,5,OPT,0.236
+Loop,loop length,6.0,13,5,LFU,0.415
+Loop,loop length,6.0,13,5,SC,0.901
+Loop,loop length,6.0,14,5,FIFO,0.814
+Loop,loop length,6.0,14,5,LRU,0.936
+Loop,loop length,6.0,14,5,OPT,0.242
+Loop,loop length,6.0,14,5,LFU,0.417
+Loop,loop length,6.0,14,5,SC,0.833
+Loop,loop length,6.0,15,5,FIFO,0.692
+Loop,loop length,6.0,15,5,LRU,0.884
+Loop,loop length,6.0,15,5,OPT,0.23
+Loop,loop length,6.0,15,5,LFU,0.347
+Loop,loop length,6.0,15,5,SC,0.684
+Loop,loop length,6.0,16,5,FIFO,0.79
+Loop,loop length,6.0,16,5,LRU,0.951
+Loop,loop length,6.0,16,5,OPT,0.236
+Loop,loop length,6.0,16,5,LFU,0.377
+Loop,loop length,6.0,16,5,SC,0.795
+Loop,loop length,6.0,17,5,FIFO,0.882
+Loop,loop length,6.0,17,5,LRU,0.949
+Loop,loop length,6.0,17,5,OPT,0.223
+Loop,loop length,6.0,17,5,LFU,0.422
+Loop,loop length,6.0,17,5,SC,0.726
+Loop,loop length,6.0,18,5,FIFO,0.858
+Loop,loop length,6.0,18,5,LRU,0.934
+Loop,loop length,6.0,18,5,OPT,0.235
+Loop,loop length,6.0,18,5,LFU,0.489
+Loop,loop length,6.0,18,5,SC,0.834
+Loop,loop length,6.0,19,5,FIFO,0.828
+Loop,loop length,6.0,19,5,LRU,0.93
+Loop,loop length,6.0,19,5,OPT,0.233
+Loop,loop length,6.0,19,5,LFU,0.345
+Loop,loop length,6.0,19,5,SC,0.918
+Loop,loop length,6.0,20,5,FIFO,0.865
+Loop,loop length,6.0,20,5,LRU,0.909
+Loop,loop length,6.0,20,5,OPT,0.232
+Loop,loop length,6.0,20,5,LFU,0.461
+Loop,loop length,6.0,20,5,SC,0.765
+Loop,loop length,6.0,21,5,FIFO,0.777
+Loop,loop length,6.0,21,5,LRU,0.909
+Loop,loop length,6.0,21,5,OPT,0.22
+Loop,loop length,6.0,21,5,LFU,0.353
+Loop,loop length,6.0,21,5,SC,0.778
+Loop,loop length,6.0,22,5,FIFO,0.814
+Loop,loop length,6.0,22,5,LRU,0.937
+Loop,loop length,6.0,22,5,OPT,0.234
+Loop,loop length,6.0,22,5,LFU,0.362
+Loop,loop length,6.0,22,5,SC,0.805
+Loop,loop length,6.0,23,5,FIFO,0.84
+Loop,loop length,6.0,23,5,LRU,0.928
+Loop,loop length,6.0,23,5,OPT,0.242
+Loop,loop length,6.0,23,5,LFU,0.391
+Loop,loop length,6.0,23,5,SC,0.83
+Loop,loop length,6.0,24,5,FIFO,0.932
+Loop,loop length,6.0,24,5,LRU,0.929
+Loop,loop length,6.0,24,5,OPT,0.232
+Loop,loop length,6.0,24,5,LFU,0.369
+Loop,loop length,6.0,24,5,SC,0.901
+Loop,loop length,6.0,25,5,FIFO,0.718
+Loop,loop length,6.0,25,5,LRU,0.94
+Loop,loop length,6.0,25,5,OPT,0.244
+Loop,loop length,6.0,25,5,LFU,0.538
+Loop,loop length,6.0,25,5,SC,0.754
+Loop,loop length,6.0,26,5,FIFO,0.917
+Loop,loop length,6.0,26,5,LRU,0.941
+Loop,loop length,6.0,26,5,OPT,0.237
+Loop,loop length,6.0,26,5,LFU,0.462
+Loop,loop length,6.0,26,5,SC,0.897
+Loop,loop length,6.0,27,5,FIFO,0.926
+Loop,loop length,6.0,27,5,LRU,0.927
+Loop,loop length,6.0,27,5,OPT,0.237
+Loop,loop length,6.0,27,5,LFU,0.39
+Loop,loop length,6.0,27,5,SC,0.926
+Loop,loop length,6.0,28,5,FIFO,0.789
+Loop,loop length,6.0,28,5,LRU,0.919
+Loop,loop length,6.0,28,5,OPT,0.248
+Loop,loop length,6.0,28,5,LFU,0.452
+Loop,loop length,6.0,28,5,SC,0.808
+Loop,loop length,6.0,29,5,FIFO,0.874
+Loop,loop length,6.0,29,5,LRU,0.92
+Loop,loop length,6.0,29,5,OPT,0.224
+Loop,loop length,6.0,29,5,LFU,0.36
+Loop,loop length,6.0,29,5,SC,0.801
+Loop,loop length,10.0,0,9,FIFO,0.578
+Loop,loop length,10.0,0,9,LRU,0.796
+Loop,loop length,10.0,0,9,OPT,0.133
+Loop,loop length,10.0,0,9,LFU,0.221
+Loop,loop length,10.0,0,9,SC,0.456
+Loop,loop length,10.0,1,9,FIFO,0.623
+Loop,loop length,10.0,1,9,LRU,0.793
+Loop,loop length,10.0,1,9,OPT,0.137
+Loop,loop length,10.0,1,9,LFU,0.24
+Loop,loop length,10.0,1,9,SC,0.734
+Loop,loop length,10.0,2,9,FIFO,0.668
+Loop,loop length,10.0,2,9,LRU,0.857
+Loop,loop length,10.0,2,9,OPT,0.148
+Loop,loop length,10.0,2,9,LFU,0.268
+Loop,loop length,10.0,2,9,SC,0.545
+Loop,loop length,10.0,3,9,FIFO,0.601
+Loop,loop length,10.0,3,9,LRU,0.809
+Loop,loop length,10.0,3,9,OPT,0.133
+Loop,loop length,10.0,3,9,LFU,0.25
+Loop,loop length,10.0,3,9,SC,0.645
+Loop,loop length,10.0,4,9,FIFO,0.674
+Loop,loop length,10.0,4,9,LRU,0.796
+Loop,loop length,10.0,4,9,OPT,0.138
+Loop,loop length,10.0,4,9,LFU,0.274
+Loop,loop length,10.0,4,9,SC,0.521
+Loop,loop length,10.0,5,9,FIFO,0.601
+Loop,loop length,10.0,5,9,LRU,0.796
+Loop,loop length,10.0,5,9,OPT,0.131
+Loop,loop length,10.0,5,9,LFU,0.288
+Loop,loop length,10.0,5,9,SC,0.576
+Loop,loop length,10.0,6,9,FIFO,0.632
+Loop,loop length,10.0,6,9,LRU,0.838
+Loop,loop length,10.0,6,9,OPT,0.141
+Loop,loop length,10.0,6,9,LFU,0.327
+Loop,loop length,10.0,6,9,SC,0.691
+Loop,loop length,10.0,7,9,FIFO,0.806
+Loop,loop length,10.0,7,9,LRU,0.84
+Loop,loop length,10.0,7,9,OPT,0.144
+Loop,loop length,10.0,7,9,LFU,0.255
+Loop,loop length,10.0,7,9,SC,0.743
+Loop,loop length,10.0,8,9,FIFO,0.505
+Loop,loop length,10.0,8,9,LRU,0.857
+Loop,loop length,10.0,8,9,OPT,0.141
+Loop,loop length,10.0,8,9,LFU,0.294
+Loop,loop length,10.0,8,9,SC,0.503
+Loop,loop length,10.0,9,9,FIFO,0.463
+Loop,loop length,10.0,9,9,LRU,0.772
+Loop,loop length,10.0,9,9,OPT,0.127
+Loop,loop length,10.0,9,9,LFU,0.213
+Loop,loop length,10.0,9,9,SC,0.522
+Loop,loop length,10.0,10,9,FIFO,0.455
+Loop,loop length,10.0,10,9,LRU,0.773
+Loop,loop length,10.0,10,9,OPT,0.137
+Loop,loop length,10.0,10,9,LFU,0.252
+Loop,loop length,10.0,10,9,SC,0.455
+Loop,loop length,10.0,11,9,FIFO,0.569
+Loop,loop length,10.0,11,9,LRU,0.795
+Loop,loop length,10.0,11,9,OPT,0.126
+Loop,loop length,10.0,11,9,LFU,0.205
+Loop,loop length,10.0,11,9,SC,0.5
+Loop,loop length,10.0,12,9,FIFO,0.663
+Loop,loop length,10.0,12,9,LRU,0.74
+Loop,loop length,10.0,12,9,OPT,0.128
+Loop,loop length,10.0,12,9,LFU,0.269
+Loop,loop length,10.0,12,9,SC,0.66
+Loop,loop length,10.0,13,9,FIFO,0.639
+Loop,loop length,10.0,13,9,LRU,0.842
+Loop,loop length,10.0,13,9,OPT,0.143
+Loop,loop length,10.0,13,9,LFU,0.283
+Loop,loop length,10.0,13,9,SC,0.534
+Loop,loop length,10.0,14,9,FIFO,0.48
+Loop,loop length,10.0,14,9,LRU,0.74
+Loop,loop length,10.0,14,9,OPT,0.135
+Loop,loop length,10.0,14,9,LFU,0.279
+Loop,loop length,10.0,14,9,SC,0.573
+Loop,loop length,10.0,15,9,FIFO,0.447
+Loop,loop length,10.0,15,9,LRU,0.768
+Loop,loop length,10.0,15,9,OPT,0.131
+Loop,loop length,10.0,15,9,LFU,0.217
+Loop,loop length,10.0,15,9,SC,0.46
+Loop,loop length,10.0,16,9,FIFO,0.586
+Loop,loop length,10.0,16,9,LRU,0.822
+Loop,loop length,10.0,16,9,OPT,0.139
+Loop,loop length,10.0,16,9,LFU,0.242
+Loop,loop length,10.0,16,9,SC,0.521
+Loop,loop length,10.0,17,9,FIFO,0.803
+Loop,loop length,10.0,17,9,LRU,0.834
+Loop,loop length,10.0,17,9,OPT,0.126
+Loop,loop length,10.0,17,9,LFU,0.208
+Loop,loop length,10.0,17,9,SC,0.626
+Loop,loop length,10.0,18,9,FIFO,0.49
+Loop,loop length,10.0,18,9,LRU,0.757
+Loop,loop length,10.0,18,9,OPT,0.133
+Loop,loop length,10.0,18,9,LFU,0.234
+Loop,loop length,10.0,18,9,SC,0.575
+Loop,loop length,10.0,19,9,FIFO,0.719
+Loop,loop length,10.0,19,9,LRU,0.826
+Loop,loop length,10.0,19,9,OPT,0.14
+Loop,loop length,10.0,19,9,LFU,0.23
+Loop,loop length,10.0,19,9,SC,0.578
+Loop,loop length,10.0,20,9,FIFO,0.549
+Loop,loop length,10.0,20,9,LRU,0.785
+Loop,loop length,10.0,20,9,OPT,0.134
+Loop,loop length,10.0,20,9,LFU,0.24
+Loop,loop length,10.0,20,9,SC,0.518
+Loop,loop length,10.0,21,9,FIFO,0.711
+Loop,loop length,10.0,21,9,LRU,0.817
+Loop,loop length,10.0,21,9,OPT,0.134
+Loop,loop length,10.0,21,9,LFU,0.22
+Loop,loop length,10.0,21,9,SC,0.686
+Loop,loop length,10.0,22,9,FIFO,0.534
+Loop,loop length,10.0,22,9,LRU,0.827
+Loop,loop length,10.0,22,9,OPT,0.137
+Loop,loop length,10.0,22,9,LFU,0.224
+Loop,loop length,10.0,22,9,SC,0.515
+Loop,loop length,10.0,23,9,FIFO,0.856
+Loop,loop length,10.0,23,9,LRU,0.857
+Loop,loop length,10.0,23,9,OPT,0.149
+Loop,loop length,10.0,23,9,LFU,0.274
+Loop,loop length,10.0,23,9,SC,0.714
+Loop,loop length,10.0,24,9,FIFO,0.831
+Loop,loop length,10.0,24,9,LRU,0.819
+Loop,loop length,10.0,24,9,OPT,0.14
+Loop,loop length,10.0,24,9,LFU,0.231
+Loop,loop length,10.0,24,9,SC,0.5
+Loop,loop length,10.0,25,9,FIFO,0.455
+Loop,loop length,10.0,25,9,LRU,0.796
+Loop,loop length,10.0,25,9,OPT,0.14
+Loop,loop length,10.0,25,9,LFU,0.233
+Loop,loop length,10.0,25,9,SC,0.455
+Loop,loop length,10.0,26,9,FIFO,0.645
+Loop,loop length,10.0,26,9,LRU,0.831
+Loop,loop length,10.0,26,9,OPT,0.138
+Loop,loop length,10.0,26,9,LFU,0.286
+Loop,loop length,10.0,26,9,SC,0.652
+Loop,loop length,10.0,27,9,FIFO,0.664
+Loop,loop length,10.0,27,9,LRU,0.82
+Loop,loop length,10.0,27,9,OPT,0.142
+Loop,loop length,10.0,27,9,LFU,0.266
+Loop,loop length,10.0,27,9,SC,0.651
+Loop,loop length,10.0,28,9,FIFO,0.59
+Loop,loop length,10.0,28,9,LRU,0.75
+Loop,loop length,10.0,28,9,OPT,0.146
+Loop,loop length,10.0,28,9,LFU,0.243
+Loop,loop length,10.0,28,9,SC,0.557
+Loop,loop length,10.0,29,9,FIFO,0.535
+Loop,loop length,10.0,29,9,LRU,0.824
+Loop,loop length,10.0,29,9,OPT,0.136
+Loop,loop length,10.0,29,9,LFU,0.226
+Loop,loop length,10.0,29,9,SC,0.54
+Loop,loop length,12.0,0,11,FIFO,0.538
+Loop,loop length,12.0,0,11,LRU,0.737
+Loop,loop length,12.0,0,11,OPT,0.111
+Loop,loop length,12.0,0,11,LFU,0.181
+Loop,loop length,12.0,0,11,SC,0.489
+Loop,loop length,12.0,1,11,FIFO,0.603
+Loop,loop length,12.0,1,11,LRU,0.751
+Loop,loop length,12.0,1,11,OPT,0.113
+Loop,loop length,12.0,1,11,LFU,0.209
+Loop,loop length,12.0,1,11,SC,0.565
+Loop,loop length,12.0,2,11,FIFO,0.553
+Loop,loop length,12.0,2,11,LRU,0.752
+Loop,loop length,12.0,2,11,OPT,0.118
+Loop,loop length,12.0,2,11,LFU,0.231
+Loop,loop length,12.0,2,11,SC,0.538
+Loop,loop length,12.0,3,11,FIFO,0.671
+Loop,loop length,12.0,3,11,LRU,0.75
+Loop,loop length,12.0,3,11,OPT,0.108
+Loop,loop length,12.0,3,11,LFU,0.197
+Loop,loop length,12.0,3,11,SC,0.715
+Loop,loop length,12.0,4,11,FIFO,0.474
+Loop,loop length,12.0,4,11,LRU,0.727
+Loop,loop length,12.0,4,11,OPT,0.119
+Loop,loop length,12.0,4,11,LFU,0.212
+Loop,loop length,12.0,4,11,SC,0.419
+Loop,loop length,12.0,5,11,FIFO,0.491
+Loop,loop length,12.0,5,11,LRU,0.702
+Loop,loop length,12.0,5,11,OPT,0.104
+Loop,loop length,12.0,5,11,LFU,0.254
+Loop,loop length,12.0,5,11,SC,0.495
+Loop,loop length,12.0,6,11,FIFO,0.479
+Loop,loop length,12.0,6,11,LRU,0.788
+Loop,loop length,12.0,6,11,OPT,0.112
+Loop,loop length,12.0,6,11,LFU,0.3
+Loop,loop length,12.0,6,11,SC,0.538
+Loop,loop length,12.0,7,11,FIFO,0.494
+Loop,loop length,12.0,7,11,LRU,0.781
+Loop,loop length,12.0,7,11,OPT,0.121
+Loop,loop length,12.0,7,11,LFU,0.207
+Loop,loop length,12.0,7,11,SC,0.432
+Loop,loop length,12.0,8,11,FIFO,0.478
+Loop,loop length,12.0,8,11,LRU,0.83
+Loop,loop length,12.0,8,11,OPT,0.12
+Loop,loop length,12.0,8,11,LFU,0.269
+Loop,loop length,12.0,8,11,SC,0.51
+Loop,loop length,12.0,9,11,FIFO,0.49
+Loop,loop length,12.0,9,11,LRU,0.72
+Loop,loop length,12.0,9,11,OPT,0.109
+Loop,loop length,12.0,9,11,LFU,0.186
+Loop,loop length,12.0,9,11,SC,0.57
+Loop,loop length,12.0,10,11,FIFO,0.459
+Loop,loop length,12.0,10,11,LRU,0.683
+Loop,loop length,12.0,10,11,OPT,0.114
+Loop,loop length,12.0,10,11,LFU,0.203
+Loop,loop length,12.0,10,11,SC,0.429
+Loop,loop length,12.0,11,11,FIFO,0.704
+Loop,loop length,12.0,11,11,LRU,0.794
+Loop,loop length,12.0,11,11,OPT,0.108
+Loop,loop length,12.0,11,11,LFU,0.207
+Loop,loop length,12.0,11,11,SC,0.552
+Loop,loop length,12.0,12,11,FIFO,0.552
+Loop,loop length,12.0,12,11,LRU,0.669
+Loop,loop length,12.0,12,11,OPT,0.103
+Loop,loop length,12.0,12,11,LFU,0.239
+Loop,loop length,12.0,12,11,SC,0.563
+Loop,loop length,12.0,13,11,FIFO,0.562
+Loop,loop length,12.0,13,11,LRU,0.758
+Loop,loop length,12.0,13,11,OPT,0.117
+Loop,loop length,12.0,13,11,LFU,0.247
+Loop,loop length,12.0,13,11,SC,0.481
+Loop,loop length,12.0,14,11,FIFO,0.555
+Loop,loop length,12.0,14,11,LRU,0.642
+Loop,loop length,12.0,14,11,OPT,0.106
+Loop,loop length,12.0,14,11,LFU,0.237
+Loop,loop length,12.0,14,11,SC,0.439
+Loop,loop length,12.0,15,11,FIFO,0.38
+Loop,loop length,12.0,15,11,LRU,0.685
+Loop,loop length,12.0,15,11,OPT,0.114
+Loop,loop length,12.0,15,11,LFU,0.194
+Loop,loop length,12.0,15,11,SC,0.376
+Loop,loop length,12.0,16,11,FIFO,0.544
+Loop,loop length,12.0,16,11,LRU,0.733
+Loop,loop length,12.0,16,11,OPT,0.107
+Loop,loop length,12.0,16,11,LFU,0.204
+Loop,loop length,12.0,16,11,SC,0.435
+Loop,loop length,12.0,17,11,FIFO,0.51
+Loop,loop length,12.0,17,11,LRU,0.781
+Loop,loop length,12.0,17,11,OPT,0.104
+Loop,loop length,12.0,17,11,LFU,0.178
+Loop,loop length,12.0,17,11,SC,0.606
+Loop,loop length,12.0,18,11,FIFO,0.468
+Loop,loop length,12.0,18,11,LRU,0.714
+Loop,loop length,12.0,18,11,OPT,0.108
+Loop,loop length,12.0,18,11,LFU,0.204
+Loop,loop length,12.0,18,11,SC,0.516
+Loop,loop length,12.0,19,11,FIFO,0.456
+Loop,loop length,12.0,19,11,LRU,0.719
+Loop,loop length,12.0,19,11,OPT,0.112
+Loop,loop length,12.0,19,11,LFU,0.186
+Loop,loop length,12.0,19,11,SC,0.438
+Loop,loop length,12.0,20,11,FIFO,0.553
+Loop,loop length,12.0,20,11,LRU,0.675
+Loop,loop length,12.0,20,11,OPT,0.11
+Loop,loop length,12.0,20,11,LFU,0.203
+Loop,loop length,12.0,20,11,SC,0.486
+Loop,loop length,12.0,21,11,FIFO,0.517
+Loop,loop length,12.0,21,11,LRU,0.763
+Loop,loop length,12.0,21,11,OPT,0.111
+Loop,loop length,12.0,21,11,LFU,0.192
+Loop,loop length,12.0,21,11,SC,0.509
+Loop,loop length,12.0,22,11,FIFO,0.53
+Loop,loop length,12.0,22,11,LRU,0.715
+Loop,loop length,12.0,22,11,OPT,0.109
+Loop,loop length,12.0,22,11,LFU,0.194
+Loop,loop length,12.0,22,11,SC,0.439
+Loop,loop length,12.0,23,11,FIFO,0.538
+Loop,loop length,12.0,23,11,LRU,0.763
+Loop,loop length,12.0,23,11,OPT,0.128
+Loop,loop length,12.0,23,11,LFU,0.271
+Loop,loop length,12.0,23,11,SC,0.518
+Loop,loop length,12.0,24,11,FIFO,0.45
+Loop,loop length,12.0,24,11,LRU,0.729
+Loop,loop length,12.0,24,11,OPT,0.108
+Loop,loop length,12.0,24,11,LFU,0.194
+Loop,loop length,12.0,24,11,SC,0.452
+Loop,loop length,12.0,25,11,FIFO,0.441
+Loop,loop length,12.0,25,11,LRU,0.72
+Loop,loop length,12.0,25,11,OPT,0.115
+Loop,loop length,12.0,25,11,LFU,0.197
+Loop,loop length,12.0,25,11,SC,0.405
+Loop,loop length,12.0,26,11,FIFO,0.649
+Loop,loop length,12.0,26,11,LRU,0.794
+Loop,loop length,12.0,26,11,OPT,0.12
+Loop,loop length,12.0,26,11,LFU,0.263
+Loop,loop length,12.0,26,11,SC,0.502
+Loop,loop length,12.0,27,11,FIFO,0.476
+Loop,loop length,12.0,27,11,LRU,0.694
+Loop,loop length,12.0,27,11,OPT,0.112
+Loop,loop length,12.0,27,11,LFU,0.227
+Loop,loop length,12.0,27,11,SC,0.455
+Loop,loop length,12.0,28,11,FIFO,0.519
+Loop,loop length,12.0,28,11,LRU,0.639
+Loop,loop length,12.0,28,11,OPT,0.115
+Loop,loop length,12.0,28,11,LFU,0.191
+Loop,loop length,12.0,28,11,SC,0.426
+Loop,loop length,12.0,29,11,FIFO,0.527
+Loop,loop length,12.0,29,11,LRU,0.732
+Loop,loop length,12.0,29,11,OPT,0.11
+Loop,loop length,12.0,29,11,LFU,0.183
+Loop,loop length,12.0,29,11,SC,0.468
+Loop,noise,0.0,0,7,FIFO,1.0
+Loop,noise,0.0,0,7,LRU,1.0
+Loop,noise,0.0,0,7,OPT,0.149
+Loop,noise,0.0,0,7,LFU,1.0
+Loop,noise,0.0,0,7,SC,1.0
+Loop,noise,0.0,1,7,FIFO,1.0
+Loop,noise,0.0,1,7,LRU,1.0
+Loop,noise,0.0,1,7,OPT,0.149
+Loop,noise,0.0,1,7,LFU,1.0
+Loop,noise,0.0,1,7,SC,1.0
+Loop,noise,0.0,2,7,FIFO,1.0
+Loop,noise,0.0,2,7,LRU,1.0
+Loop,noise,0.0,2,7,OPT,0.149
+Loop,noise,0.0,2,7,LFU,1.0
+Loop,noise,0.0,2,7,SC,1.0
+Loop,noise,0.0,3,7,FIFO,1.0
+Loop,noise,0.0,3,7,LRU,1.0
+Loop,noise,0.0,3,7,OPT,0.149
+Loop,noise,0.0,3,7,LFU,1.0
+Loop,noise,0.0,3,7,SC,1.0
+Loop,noise,0.0,4,7,FIFO,1.0
+Loop,noise,0.0,4,7,LRU,1.0
+Loop,noise,0.0,4,7,OPT,0.149
+Loop,noise,0.0,4,7,LFU,1.0
+Loop,noise,0.0,4,7,SC,1.0
+Loop,noise,0.0,5,7,FIFO,1.0
+Loop,noise,0.0,5,7,LRU,1.0
+Loop,noise,0.0,5,7,OPT,0.149
+Loop,noise,0.0,5,7,LFU,1.0
+Loop,noise,0.0,5,7,SC,1.0
+Loop,noise,0.0,6,7,FIFO,1.0
+Loop,noise,0.0,6,7,LRU,1.0
+Loop,noise,0.0,6,7,OPT,0.149
+Loop,noise,0.0,6,7,LFU,1.0
+Loop,noise,0.0,6,7,SC,1.0
+Loop,noise,0.0,7,7,FIFO,1.0
+Loop,noise,0.0,7,7,LRU,1.0
+Loop,noise,0.0,7,7,OPT,0.149
+Loop,noise,0.0,7,7,LFU,1.0
+Loop,noise,0.0,7,7,SC,1.0
+Loop,noise,0.0,8,7,FIFO,1.0
+Loop,noise,0.0,8,7,LRU,1.0
+Loop,noise,0.0,8,7,OPT,0.149
+Loop,noise,0.0,8,7,LFU,1.0
+Loop,noise,0.0,8,7,SC,1.0
+Loop,noise,0.0,9,7,FIFO,1.0
+Loop,noise,0.0,9,7,LRU,1.0
+Loop,noise,0.0,9,7,OPT,0.149
+Loop,noise,0.0,9,7,LFU,1.0
+Loop,noise,0.0,9,7,SC,1.0
+Loop,noise,0.0,10,7,FIFO,1.0
+Loop,noise,0.0,10,7,LRU,1.0
+Loop,noise,0.0,10,7,OPT,0.149
+Loop,noise,0.0,10,7,LFU,1.0
+Loop,noise,0.0,10,7,SC,1.0
+Loop,noise,0.0,11,7,FIFO,1.0
+Loop,noise,0.0,11,7,LRU,1.0
+Loop,noise,0.0,11,7,OPT,0.149
+Loop,noise,0.0,11,7,LFU,1.0
+Loop,noise,0.0,11,7,SC,1.0
+Loop,noise,0.0,12,7,FIFO,1.0
+Loop,noise,0.0,12,7,LRU,1.0
+Loop,noise,0.0,12,7,OPT,0.149
+Loop,noise,0.0,12,7,LFU,1.0
+Loop,noise,0.0,12,7,SC,1.0
+Loop,noise,0.0,13,7,FIFO,1.0
+Loop,noise,0.0,13,7,LRU,1.0
+Loop,noise,0.0,13,7,OPT,0.149
+Loop,noise,0.0,13,7,LFU,1.0
+Loop,noise,0.0,13,7,SC,1.0
+Loop,noise,0.0,14,7,FIFO,1.0
+Loop,noise,0.0,14,7,LRU,1.0
+Loop,noise,0.0,14,7,OPT,0.149
+Loop,noise,0.0,14,7,LFU,1.0
+Loop,noise,0.0,14,7,SC,1.0
+Loop,noise,0.0,15,7,FIFO,1.0
+Loop,noise,0.0,15,7,LRU,1.0
+Loop,noise,0.0,15,7,OPT,0.149
+Loop,noise,0.0,15,7,LFU,1.0
+Loop,noise,0.0,15,7,SC,1.0
+Loop,noise,0.0,16,7,FIFO,1.0
+Loop,noise,0.0,16,7,LRU,1.0
+Loop,noise,0.0,16,7,OPT,0.149
+Loop,noise,0.0,16,7,LFU,1.0
+Loop,noise,0.0,16,7,SC,1.0
+Loop,noise,0.0,17,7,FIFO,1.0
+Loop,noise,0.0,17,7,LRU,1.0
+Loop,noise,0.0,17,7,OPT,0.149
+Loop,noise,0.0,17,7,LFU,1.0
+Loop,noise,0.0,17,7,SC,1.0
+Loop,noise,0.0,18,7,FIFO,1.0
+Loop,noise,0.0,18,7,LRU,1.0
+Loop,noise,0.0,18,7,OPT,0.149
+Loop,noise,0.0,18,7,LFU,1.0
+Loop,noise,0.0,18,7,SC,1.0
+Loop,noise,0.0,19,7,FIFO,1.0
+Loop,noise,0.0,19,7,LRU,1.0
+Loop,noise,0.0,19,7,OPT,0.149
+Loop,noise,0.0,19,7,LFU,1.0
+Loop,noise,0.0,19,7,SC,1.0
+Loop,noise,0.0,20,7,FIFO,1.0
+Loop,noise,0.0,20,7,LRU,1.0
+Loop,noise,0.0,20,7,OPT,0.149
+Loop,noise,0.0,20,7,LFU,1.0
+Loop,noise,0.0,20,7,SC,1.0
+Loop,noise,0.0,21,7,FIFO,1.0
+Loop,noise,0.0,21,7,LRU,1.0
+Loop,noise,0.0,21,7,OPT,0.149
+Loop,noise,0.0,21,7,LFU,1.0
+Loop,noise,0.0,21,7,SC,1.0
+Loop,noise,0.0,22,7,FIFO,1.0
+Loop,noise,0.0,22,7,LRU,1.0
+Loop,noise,0.0,22,7,OPT,0.149
+Loop,noise,0.0,22,7,LFU,1.0
+Loop,noise,0.0,22,7,SC,1.0
+Loop,noise,0.0,23,7,FIFO,1.0
+Loop,noise,0.0,23,7,LRU,1.0
+Loop,noise,0.0,23,7,OPT,0.149
+Loop,noise,0.0,23,7,LFU,1.0
+Loop,noise,0.0,23,7,SC,1.0
+Loop,noise,0.0,24,7,FIFO,1.0
+Loop,noise,0.0,24,7,LRU,1.0
+Loop,noise,0.0,24,7,OPT,0.149
+Loop,noise,0.0,24,7,LFU,1.0
+Loop,noise,0.0,24,7,SC,1.0
+Loop,noise,0.0,25,7,FIFO,1.0
+Loop,noise,0.0,25,7,LRU,1.0
+Loop,noise,0.0,25,7,OPT,0.149
+Loop,noise,0.0,25,7,LFU,1.0
+Loop,noise,0.0,25,7,SC,1.0
+Loop,noise,0.0,26,7,FIFO,1.0
+Loop,noise,0.0,26,7,LRU,1.0
+Loop,noise,0.0,26,7,OPT,0.149
+Loop,noise,0.0,26,7,LFU,1.0
+Loop,noise,0.0,26,7,SC,1.0
+Loop,noise,0.0,27,7,FIFO,1.0
+Loop,noise,0.0,27,7,LRU,1.0
+Loop,noise,0.0,27,7,OPT,0.149
+Loop,noise,0.0,27,7,LFU,1.0
+Loop,noise,0.0,27,7,SC,1.0
+Loop,noise,0.0,28,7,FIFO,1.0
+Loop,noise,0.0,28,7,LRU,1.0
+Loop,noise,0.0,28,7,OPT,0.149
+Loop,noise,0.0,28,7,LFU,1.0
+Loop,noise,0.0,28,7,SC,1.0
+Loop,noise,0.0,29,7,FIFO,1.0
+Loop,noise,0.0,29,7,LRU,1.0
+Loop,noise,0.0,29,7,OPT,0.149
+Loop,noise,0.0,29,7,LFU,1.0
+Loop,noise,0.0,29,7,SC,1.0
+Loop,noise,0.1,0,7,FIFO,0.545
+Loop,noise,0.1,0,7,LRU,0.82
+Loop,noise,0.1,0,7,OPT,0.19
+Loop,noise,0.1,0,7,LFU,0.292
+Loop,noise,0.1,0,7,SC,0.598
+Loop,noise,0.1,1,7,FIFO,0.534
+Loop,noise,0.1,1,7,LRU,0.813
+Loop,noise,0.1,1,7,OPT,0.203
+Loop,noise,0.1,1,7,LFU,0.34
+Loop,noise,0.1,1,7,SC,0.74
+Loop,noise,0.1,2,7,FIFO,0.601
+Loop,noise,0.1,2,7,LRU,0.801
+Loop,noise,0.1,2,7,OPT,0.204
+Loop,noise,0.1,2,7,LFU,0.296
+Loop,noise,0.1,2,7,SC,0.609
+Loop,noise,0.1,3,7,FIFO,0.595
+Loop,noise,0.1,3,7,LRU,0.802
+Loop,noise,0.1,3,7,OPT,0.185
+Loop,noise,0.1,3,7,LFU,0.295
+Loop,noise,0.1,3,7,SC,0.55
+Loop,noise,0.1,4,7,FIFO,0.529
+Loop,noise,0.1,4,7,LRU,0.724
+Loop,noise,0.1,4,7,OPT,0.187
+Loop,noise,0.1,4,7,LFU,0.294
+Loop,noise,0.1,4,7,SC,0.53
+Loop,noise,0.1,5,7,FIFO,0.553
+Loop,noise,0.1,5,7,LRU,0.779
+Loop,noise,0.1,5,7,OPT,0.196
+Loop,noise,0.1,5,7,LFU,0.295
+Loop,noise,0.1,5,7,SC,0.509
+Loop,noise,0.1,6,7,FIFO,0.607
+Loop,noise,0.1,6,7,LRU,0.793
+Loop,noise,0.1,6,7,OPT,0.186
+Loop,noise,0.1,6,7,LFU,0.288
+Loop,noise,0.1,6,7,SC,0.601
+Loop,noise,0.1,7,7,FIFO,0.594
+Loop,noise,0.1,7,7,LRU,0.802
+Loop,noise,0.1,7,7,OPT,0.197
+Loop,noise,0.1,7,7,LFU,0.297
+Loop,noise,0.1,7,7,SC,0.583
+Loop,noise,0.1,8,7,FIFO,0.699
+Loop,noise,0.1,8,7,LRU,0.806
+Loop,noise,0.1,8,7,OPT,0.195
+Loop,noise,0.1,8,7,LFU,0.312
+Loop,noise,0.1,8,7,SC,0.663
+Loop,noise,0.1,9,7,FIFO,0.571
+Loop,noise,0.1,9,7,LRU,0.851
+Loop,noise,0.1,9,7,OPT,0.195
+Loop,noise,0.1,9,7,LFU,0.292
+Loop,noise,0.1,9,7,SC,0.728
+Loop,noise,0.1,10,7,FIFO,0.476
+Loop,noise,0.1,10,7,LRU,0.739
+Loop,noise,0.1,10,7,OPT,0.182
+Loop,noise,0.1,10,7,LFU,0.282
+Loop,noise,0.1,10,7,SC,0.493
+Loop,noise,0.1,11,7,FIFO,0.597
+Loop,noise,0.1,11,7,LRU,0.801
+Loop,noise,0.1,11,7,OPT,0.201
+Loop,noise,0.1,11,7,LFU,0.415
+Loop,noise,0.1,11,7,SC,0.543
+Loop,noise,0.1,12,7,FIFO,0.553
+Loop,noise,0.1,12,7,LRU,0.833
+Loop,noise,0.1,12,7,OPT,0.202
+Loop,noise,0.1,12,7,LFU,0.334
+Loop,noise,0.1,12,7,SC,0.661
+Loop,noise,0.1,13,7,FIFO,0.572
+Loop,noise,0.1,13,7,LRU,0.795
+Loop,noise,0.1,13,7,OPT,0.199
+Loop,noise,0.1,13,7,LFU,0.301
+Loop,noise,0.1,13,7,SC,0.647
+Loop,noise,0.1,14,7,FIFO,0.561
+Loop,noise,0.1,14,7,LRU,0.756
+Loop,noise,0.1,14,7,OPT,0.18
+Loop,noise,0.1,14,7,LFU,0.28
+Loop,noise,0.1,14,7,SC,0.616
+Loop,noise,0.1,15,7,FIFO,0.516
+Loop,noise,0.1,15,7,LRU,0.823
+Loop,noise,0.1,15,7,OPT,0.205
+Loop,noise,0.1,15,7,LFU,0.286
+Loop,noise,0.1,15,7,SC,0.578
+Loop,noise,0.1,16,7,FIFO,0.639
+Loop,noise,0.1,16,7,LRU,0.792
+Loop,noise,0.1,16,7,OPT,0.206
+Loop,noise,0.1,16,7,LFU,0.321
+Loop,noise,0.1,16,7,SC,0.64
+Loop,noise,0.1,17,7,FIFO,0.708
+Loop,noise,0.1,17,7,LRU,0.85
+Loop,noise,0.1,17,7,OPT,0.185
+Loop,noise,0.1,17,7,LFU,0.348
+Loop,noise,0.1,17,7,SC,0.673
+Loop,noise,0.1,18,7,FIFO,0.586
+Loop,noise,0.1,18,7,LRU,0.771
+Loop,noise,0.1,18,7,OPT,0.198
+Loop,noise,0.1,18,7,LFU,0.296
+Loop,noise,0.1,18,7,SC,0.558
+Loop,noise,0.1,19,7,FIFO,0.631
+Loop,noise,0.1,19,7,LRU,0.752
+Loop,noise,0.1,19,7,OPT,0.197
+Loop,noise,0.1,19,7,LFU,0.288
+Loop,noise,0.1,19,7,SC,0.548
+Loop,noise,0.1,20,7,FIFO,0.587
+Loop,noise,0.1,20,7,LRU,0.778
+Loop,noise,0.1,20,7,OPT,0.192
+Loop,noise,0.1,20,7,LFU,0.305
+Loop,noise,0.1,20,7,SC,0.605
+Loop,noise,0.1,21,7,FIFO,0.662
+Loop,noise,0.1,21,7,LRU,0.75
+Loop,noise,0.1,21,7,OPT,0.18
+Loop,noise,0.1,21,7,LFU,0.293
+Loop,noise,0.1,21,7,SC,0.562
+Loop,noise,0.1,22,7,FIFO,0.532
+Loop,noise,0.1,22,7,LRU,0.744
+Loop,noise,0.1,22,7,OPT,0.186
+Loop,noise,0.1,22,7,LFU,0.291
+Loop,noise,0.1,22,7,SC,0.582
+Loop,noise,0.1,23,7,FIFO,0.562
+Loop,noise,0.1,23,7,LRU,0.776
+Loop,noise,0.1,23,7,OPT,0.201
+Loop,noise,0.1,23,7,LFU,0.359
+Loop,noise,0.1,23,7,SC,0.544
+Loop,noise,0.1,24,7,FIFO,0.525
+Loop,noise,0.1,24,7,LRU,0.781
+Loop,noise,0.1,24,7,OPT,0.194
+Loop,noise,0.1,24,7,LFU,0.344
+Loop,noise,0.1,24,7,SC,0.59
+Loop,noise,0.1,25,7,FIFO,0.525
+Loop,noise,0.1,25,7,LRU,0.754
+Loop,noise,0.1,25,7,OPT,0.194
+Loop,noise,0.1,25,7,LFU,0.297
+Loop,noise,0.1,25,7,SC,0.563
+Loop,noise,0.1,26,7,FIFO,0.558
+Loop,noise,0.1,26,7,LRU,0.805
+Loop,noise,0.1,26,7,OPT,0.199
+Loop,noise,0.1,26,7,LFU,0.298
+Loop,noise,0.1,26,7,SC,0.657
+Loop,noise,0.1,27,7,FIFO,0.618
+Loop,noise,0.1,27,7,LRU,0.769
+Loop,noise,0.1,27,7,OPT,0.2
+Loop,noise,0.1,27,7,LFU,0.291
+Loop,noise,0.1,27,7,SC,0.603
+Loop,noise,0.1,28,7,FIFO,0.495
+Loop,noise,0.1,28,7,LRU,0.742
+Loop,noise,0.1,28,7,OPT,0.19
+Loop,noise,0.1,28,7,LFU,0.3
+Loop,noise,0.1,28,7,SC,0.501
+Loop,noise,0.1,29,7,FIFO,0.513
+Loop,noise,0.1,29,7,LRU,0.824
+Loop,noise,0.1,29,7,OPT,0.197
+Loop,noise,0.1,29,7,LFU,0.32
+Loop,noise,0.1,29,7,SC,0.629
